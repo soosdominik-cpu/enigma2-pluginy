@@ -1,0 +1,68 @@
+{
+ "enigma2-hdg17-menuicons-dominik": {
+  "name": "Ikony menu hd_glass17",
+  "about": "Ikony vlastných pluginov do hlavného menu.",
+  "version": "1.0",
+  "changes": {}
+ },
+ "enigma2-plugin-extensions-farskeoznamy": {
+  "name": "Farské oznamy",
+  "about": "Oznamy farnosti Chmeľnica na celú obrazovku.",
+  "version": "1.1",
+  "changes": {
+   "1.1": "Zväčšenú stranu je možné posúvať šípkami ▲▼, posuvník, nové nastavenia zväčšenia."
+  }
+ },
+ "enigma2-plugin-extensions-filmdb": {
+  "name": "Filmová databáza",
+  "about": "Informácie o filmoch a seriáloch z TMDb.",
+  "version": "2.0.1",
+  "changes": {}
+ },
+ "enigma2-plugin-extensions-fusionsolar": {
+  "name": "Huawei FusionSolar",
+  "about": "Výroba a spotreba fotovoltiky.",
+  "version": "1.3",
+  "changes": {}
+ },
+ "enigma2-plugin-extensions-homeycontrol": {
+  "name": "Homey ovládanie",
+  "about": "Ovládanie zariadení Homey.",
+  "version": "1.0",
+  "changes": {}
+ },
+ "enigma2-plugin-extensions-obecchmelnica": {
+  "name": "Obec Chmeľnica",
+  "about": "Vývoz odpadu, úradná tabuľa a aktuality obce.",
+  "version": "1.0",
+  "changes": {}
+ },
+ "enigma2-plugin-extensions-pluginupdater": {
+  "name": "Aktualizácie pluginov",
+  "about": "Kontroluje a inštaluje nové verzie týchto pluginov.",
+  "version": "1.0",
+  "changes": {
+   "1.0": "Prvá verzia."
+  }
+ },
+ "enigma2-plugin-extensions-pocasie": {
+  "name": "Počasie",
+  "about": "Animované počasie s predpoveďou, radarom a teplotou z Netatmo.",
+  "version": "1.0.2",
+  "changes": {
+   "1.0.2": "Ostrejšie biele písmo."
+  }
+ },
+ "enigma2-plugin-extensions-streamquality": {
+  "name": "Kvalita streamu",
+  "about": "Bitrate a hodnotenie kvality programu.",
+  "version": "1.0.1",
+  "changes": {}
+ },
+ "enigma2-plugin-extensions-unifiprotect": {
+  "name": "UniFi Protect",
+  "about": "Kamery UniFi Protect a upozornenia na udalosti.",
+  "version": "2.0",
+  "changes": {}
+ }
+}

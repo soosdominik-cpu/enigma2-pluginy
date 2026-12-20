@@ -1,0 +1,110 @@
+Package: enigma2-hdg17-menuicons-dominik
+Version: 1.0
+Depends: enigma2
+Section: extra
+Architecture: all
+Maintainer: FusionSolar Plugin <fusionsolar@localhost>
+MD5Sum: ee7ac160588db3e9bcc5ad7f6b113015
+Size: 550896
+Filename: enigma2-hdg17-menuicons_1.0_all.ipk
+Description: Ikony hlavneho menu pre skin hd_glass17 (Informacie, Casovace, Pluginy, Nastavenia, BoxTV, vyhladavania, Huawei FusionSolar, Vypnutie).
+
+Package: enigma2-plugin-extensions-farskeoznamy
+Version: 1.1
+Depends: enigma2
+Recommends: python3-pillow
+Section: extra
+Architecture: all
+Maintainer: Claude
+MD5Sum: 710127581689042c43ac2910c77e8a83
+Size: 323466
+Filename: enigma2-plugin-extensions-farskeoznamy_1.1_all.ipk
+Description: Farske oznamy zo stranky farnosti na celu obrazovku
+
+Package: enigma2-plugin-extensions-filmdb
+Version: 2.0.1
+Depends: enigma2
+Section: extra
+Architecture: all
+Maintainer: FilmDB Plugin <filmdb@localhost>
+MD5Sum: 3a0f6db9d3b6288e6c42ab3ea9f8a199
+Size: 779146
+Filename: enigma2-plugin-extensions-filmdb_2.0.1_all.ipk
+Description: Filmova databaza - popis a hodnotenie programu z TMDb, TV tipy na dnes a upozornenia na dobre filmy.
+
+Package: enigma2-plugin-extensions-fusionsolar
+Version: 1.3
+Depends: enigma2
+Section: extra
+Architecture: all
+Maintainer: FusionSolar Plugin <fusionsolar@localhost>
+MD5Sum: 1a3c8750beb50bed8289bb8228176981
+Size: 476652
+Filename: enigma2-plugin-extensions-fusionsolar_1.3_all.ipk
+Description: Graficky prehlad toku energie Huawei FusionSolar (FVE, bateria LUNA, siet, dom) s datami z Homey Pro (EMMA Modbus).
+
+Package: enigma2-plugin-extensions-homeycontrol
+Version: 1.0
+Depends: enigma2
+Section: extra
+Architecture: all
+Maintainer: Homey Control <homeycontrol@localhost>
+MD5Sum: b41f0a5c56de2c86e590bae955a211ba
+Size: 7040
+Filename: enigma2-plugin-extensions-homeycontrol_1.0_all.ipk
+Description: Ovladanie zariadeni Homey Pro (Shelly a dalsie) z prijimaca Enigma2 cez lokalne Homey Web API.
+
+Package: enigma2-plugin-extensions-obecchmelnica
+Version: 1.0
+Depends: enigma2
+Section: extra
+Architecture: all
+Maintainer: Claude
+MD5Sum: c5639c96466b6a9ea59765c6f3226721
+Size: 535834
+Filename: enigma2-plugin-extensions-obecchmelnica_1.0_all.ipk
+Description: Obec Chmelnica - vyvoz odpadu, uradna tabula a aktuality
+
+Package: enigma2-plugin-extensions-pluginupdater
+Version: 1.0
+Depends: enigma2
+Section: extra
+Architecture: all
+Maintainer: Claude
+MD5Sum: 33c3d68f337b6e5d57c7b29b13c9e893
+Size: 8674
+Filename: enigma2-plugin-extensions-pluginupdater_1.0_all.ipk
+Description: Aktualizacie pluginov - nove verzie vlastnych pluginov z GitHubu
+
+Package: enigma2-plugin-extensions-pocasie
+Version: 1.0.2
+Depends: enigma2
+Section: extra
+Architecture: all
+Maintainer: Pocasie Plugin <pocasie@localhost>
+MD5Sum: 5a1b75a8dbf50f5e39009e82a5b6953a
+Size: 22479222
+Filename: enigma2-plugin-extensions-pocasie_1.0.2_all.ipk
+Description: Pocasie - animovana kreslena krajina, Netatmo cez Homey, predpoved Open-Meteo, radar RainViewer, ovzdusie a pel, widget v infobare a upozornenia.
+
+Package: enigma2-plugin-extensions-streamquality
+Version: 1.0.1
+Depends: enigma2
+Section: extra
+Architecture: all
+Maintainer: StreamQuality Plugin <streamquality@localhost>
+MD5Sum: 3ab0a6045624cdae576ea1c492d100e0
+Size: 4023384
+Filename: enigma2-plugin-extensions-streamquality_1.0.1_all.ipk
+Description: Kvalita streamu - bitrate a hodnotenie kvality programu, panel, rohovy odznak a upozornenie.
+
+Package: enigma2-plugin-extensions-unifiprotect
+Version: 2.0
+Depends: enigma2
+Section: extra
+Architecture: all
+Maintainer: UniFi Protect Plugin <unifiprotect@localhost>
+MD5Sum: 13d063152b8f70037741c7d3a32a15aa
+Size: 169818
+Filename: enigma2-plugin-extensions-unifiprotect_2.0_all.ipk
+Description: Kamery UniFi Protect na Enigma2 - mriezka kamier, zivy obraz, udalosti a upozornenia pocas TV (Integration API).
