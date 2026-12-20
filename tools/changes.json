@@ -15,6 +15,7 @@
   "1.2": "Nová karta Zápisnice: zápisnice a uznesenia z obecného zastupiteľstva aj s PDF na celú obrazovku. Nová karta Register: zmluvy, faktúry a objednávky obce so sumou, partnerom a dátumami; šípkami ◄ ► filter Zmluvy/Faktúry/Objednávky, staršie záznamy sa načítajú na konci zoznamu, PDF zmlúv na celú obrazovku. Upozornenie na novú zápisnicu počas TV. Ovládanie: farebné tlačidlá a 1–5 prepínajú karty, MENU = nastavenia, INFO = obnoviť."
  },
  "enigma2-plugin-extensions-unifiprotect": {
-  "2.1": "Upozornenia len z vybraných kamier: v nastaveniach riadok „UPOZORNENIA: z ktorých kamier“ (všetky / len vybrané), OK alebo ŽLTÉ otvorí zoznam kamier – OK zapne/vypne kameru, ◄ ► nastaví, čo z nej hlásiť (všetky udalosti, len osoba a zvonček, len zvonček). Oprava: vypnutie všetkých kamier už neznamená „všetky kamery“."
+  "2.1": "Upozornenia len z vybraných kamier: v nastaveniach riadok „UPOZORNENIA: z ktorých kamier“ (všetky / len vybrané), OK alebo ŽLTÉ otvorí zoznam kamier – OK zapne/vypne kameru, ◄ ► nastaví, čo z nej hlásiť (všetky udalosti, len osoba a zvonček, len zvonček). Oprava: vypnutie všetkých kamier už neznamená „všetky kamery“.",
+  "2.1.1": "Oprava pádu (modrá obrazovka) pri otvorení zoznamu „Kamery pre upozornenia“. Obsahuje všetko z 2.1: upozornenia len z vybraných kamier a pri každej kamere výber, čo hlásiť."
  }
 }

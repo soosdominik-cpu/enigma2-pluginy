@@ -77,9 +77,10 @@
   "name": "UniFi Protect",
   "short": "kamery a udalosti UniFi Protect",
   "about": "Živý obraz a snímky z kamier UniFi Protect, mriežka kamier, zoznam udalostí a vyskakovacie okno pri pohybe alebo zvonení počas TV.",
-  "version": "2.1",
+  "version": "2.1.1",
   "changes": {
-   "2.1": "Upozornenia len z vybraných kamier: v nastaveniach riadok „UPOZORNENIA: z ktorých kamier“ (všetky / len vybrané), OK alebo ŽLTÉ otvorí zoznam kamier – OK zapne/vypne kameru, ◄ ► nastaví, čo z nej hlásiť (všetky udalosti, len osoba a zvonček, len zvonček). Oprava: vypnutie všetkých kamier už neznamená „všetky kamery“."
+   "2.1": "Upozornenia len z vybraných kamier: v nastaveniach riadok „UPOZORNENIA: z ktorých kamier“ (všetky / len vybrané), OK alebo ŽLTÉ otvorí zoznam kamier – OK zapne/vypne kameru, ◄ ► nastaví, čo z nej hlásiť (všetky udalosti, len osoba a zvonček, len zvonček). Oprava: vypnutie všetkých kamier už neznamená „všetky kamery“.",
+   "2.1.1": "Oprava pádu (modrá obrazovka) pri otvorení zoznamu „Kamery pre upozornenia“. Obsahuje všetko z 2.1: upozornenia len z vybraných kamier a pri každej kamere výber, čo hlásiť."
   }
  }
 }
