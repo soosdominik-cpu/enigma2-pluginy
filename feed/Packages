@@ -67,15 +67,15 @@ Filename: enigma2-plugin-extensions-obecchmelnica_1.1_all.ipk
 Description: Obec Chmelnica - vyvoz odpadu, uradna tabula a aktuality
 
 Package: enigma2-plugin-extensions-pluginupdater
-Version: 1.0
+Version: 2.0
 Depends: enigma2
 Section: extra
 Architecture: all
 Maintainer: Claude
-MD5Sum: 33c3d68f337b6e5d57c7b29b13c9e893
-Size: 8674
-Filename: enigma2-plugin-extensions-pluginupdater_1.0_all.ipk
-Description: Aktualizacie pluginov - nove verzie vlastnych pluginov z GitHubu
+MD5Sum: 8f71e41f47fe62c1e00a9dec4c0db9df
+Size: 288568
+Filename: enigma2-plugin-extensions-pluginupdater_2.0_all.ipk
+Description: Moje pluginy pre VU - obchod s pluginmi a aktualizacie z GitHubu
 
 Package: enigma2-plugin-extensions-pocasie
 Version: 1.0.2

@@ -1,13 +1,15 @@
 {
  "enigma2-hdg17-menuicons-dominik": {
   "name": "Ikony menu hd_glass17",
-  "about": "Ikony vlastných pluginov do hlavného menu.",
+  "short": "ikony hlavného menu",
+  "about": "Farebné ikony do hlavného menu skinu hd_glass17 pre systémové položky a vlastné pluginy.",
   "version": "1.0",
   "changes": {}
  },
  "enigma2-plugin-extensions-farskeoznamy": {
   "name": "Farské oznamy",
-  "about": "Oznamy farnosti Chmeľnica na celú obrazovku.",
+  "short": "oznamy farnosti Chmeľnica",
+  "about": "Týždenné farské oznamy, čítania a úmysly svätých omší farnosti Chmeľnica na celú obrazovku. Zväčšenie, posúvanie a upozornenie na nové oznamy počas TV.",
   "version": "1.1",
   "changes": {
    "1.1": "Zväčšenú stranu je možné posúvať šípkami ▲▼, posuvník, nové nastavenia zväčšenia."
@@ -15,41 +17,47 @@
  },
  "enigma2-plugin-extensions-filmdb": {
   "name": "Filmová databáza",
-  "about": "Informácie o filmoch a seriáloch z TMDb.",
+  "short": "filmy a seriály z TMDb",
+  "about": "Informácie o filme alebo seriáli, ktorý práve beží: hodnotenie, obsah, herci a podobné tituly z databázy TMDb, na celú obrazovku.",
   "version": "2.0.1",
   "changes": {}
  },
  "enigma2-plugin-extensions-fusionsolar": {
   "name": "Huawei FusionSolar",
-  "about": "Výroba a spotreba fotovoltiky.",
+  "short": "výroba a spotreba fotovoltiky",
+  "about": "Prehľad fotovoltiky Huawei FusionSolar: aktuálna výroba, spotreba, batéria a denné štatistiky.",
   "version": "1.3",
   "changes": {}
  },
  "enigma2-plugin-extensions-homeycontrol": {
   "name": "Homey ovládanie",
-  "about": "Ovládanie zariadení Homey.",
+  "short": "ovládanie zariadení Homey",
+  "about": "Ovládanie svetiel a zariadení cez Homey priamo z prijímača.",
   "version": "1.0",
   "changes": {}
  },
  "enigma2-plugin-extensions-obecchmelnica": {
   "name": "Obec Chmeľnica",
-  "about": "Vývoz odpadu, úradná tabuľa a aktuality obce.",
+  "short": "vývoz odpadu, úradná tabuľa, aktuality",
+  "about": "Kalendár vývozu odpadu s pripomienkou večer predtým, úradná tabuľa s PDF prílohami na celú obrazovku, aktuality obce a úradné hodiny obecného úradu.",
   "version": "1.1",
   "changes": {
    "1.1": "PDF prílohy z úradnej tabule sa dajú čítať na TV – strany, posúvanie, zväčšenie."
   }
  },
  "enigma2-plugin-extensions-pluginupdater": {
-  "name": "Aktualizácie pluginov",
-  "about": "Kontroluje a inštaluje nové verzie týchto pluginov.",
-  "version": "1.0",
+  "name": "Moje pluginy pre VU",
+  "short": "obchod s pluginmi a aktualizácie",
+  "about": "Obchod s mojimi pluginmi: inštalácia nových pluginov, aktualizácie jedným OK a odinštalovanie. Nové verzie a pluginy ponúkne sám počas sledovania TV.",
+  "version": "2.0",
   "changes": {
-   "1.0": "Prvá verzia."
+   "2.0": "Nový moderný obchod „Moje pluginy pre VU“: karty Aktualizácie / Nové / Nainštalované, ikony, popisy, odinštalovanie a ponuka nových pluginov."
   }
  },
  "enigma2-plugin-extensions-pocasie": {
   "name": "Počasie",
-  "about": "Animované počasie s predpoveďou, radarom a teplotou z Netatmo.",
+  "short": "animované počasie, predpoveď a radar",
+  "about": "Moderné počasie s kreslenou animovanou krajinou (dážď, sneh, búrky), predpoveďou na hodiny a dni, zrážkovým radarom, kvalitou ovzdušia a teplotou z vonkajšieho senzora Netatmo.",
   "version": "1.0.2",
   "changes": {
    "1.0.2": "Ostrejšie biele písmo."
@@ -57,13 +65,15 @@
  },
  "enigma2-plugin-extensions-streamquality": {
   "name": "Kvalita streamu",
-  "about": "Bitrate a hodnotenie kvality programu.",
+  "short": "bitrate a hodnotenie kvality programu",
+  "about": "Ukazuje dátový tok (bitrate) obrazu a zvuku a hodnotí kvalitu programu. Voliteľný malý odznak v rohu obrazovky.",
   "version": "1.0.1",
   "changes": {}
  },
  "enigma2-plugin-extensions-unifiprotect": {
   "name": "UniFi Protect",
-  "about": "Kamery UniFi Protect a upozornenia na udalosti.",
+  "short": "kamery a udalosti UniFi Protect",
+  "about": "Živý obraz a snímky z kamier UniFi Protect, mriežka kamier, zoznam udalostí a vyskakovacie okno pri pohybe alebo zvonení počas TV.",
   "version": "2.0",
   "changes": {}
  }

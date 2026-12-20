@@ -1,5 +1,5 @@
 #!/bin/sh
-# Jednorazové nastavenie: nainštaluje plugin „Aktualizácie pluginov“ a zdroj aktualizácií.
+# Jednorazové nastavenie: nainštaluje plugin „Moje pluginy pre VU“ a zdroj aktualizácií.
 # Použitie v PuTTY:  wget -qO- https://raw.githubusercontent.com/soosdominik-cpu/enigma2-pluginy/main/install.sh | sh
 BASE=https://raw.githubusercontent.com/soosdominik-cpu/enigma2-pluginy/main/feed
 set -e

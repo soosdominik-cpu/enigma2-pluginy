@@ -2,16 +2,26 @@
 import gzip, hashlib, io, json, os, subprocess, sys, tarfile
 FEED = sys.argv[1]
 META = {
- "enigma2-plugin-extensions-pluginupdater": ("Aktualizácie pluginov", "Kontroluje a inštaluje nové verzie týchto pluginov."),
- "enigma2-plugin-extensions-pocasie": ("Počasie", "Animované počasie s predpoveďou, radarom a teplotou z Netatmo."),
- "enigma2-plugin-extensions-farskeoznamy": ("Farské oznamy", "Oznamy farnosti Chmeľnica na celú obrazovku."),
- "enigma2-plugin-extensions-obecchmelnica": ("Obec Chmeľnica", "Vývoz odpadu, úradná tabuľa a aktuality obce."),
- "enigma2-plugin-extensions-unifiprotect": ("UniFi Protect", "Kamery UniFi Protect a upozornenia na udalosti."),
- "enigma2-plugin-extensions-fusionsolar": ("Huawei FusionSolar", "Výroba a spotreba fotovoltiky."),
- "enigma2-plugin-extensions-filmdb": ("Filmová databáza", "Informácie o filmoch a seriáloch z TMDb."),
- "enigma2-plugin-extensions-streamquality": ("Kvalita streamu", "Bitrate a hodnotenie kvality programu."),
- "enigma2-plugin-extensions-homeycontrol": ("Homey ovládanie", "Ovládanie zariadení Homey."),
- "enigma2-hdg17-menuicons-dominik": ("Ikony menu hd_glass17", "Ikony vlastných pluginov do hlavného menu."),
+ "enigma2-plugin-extensions-pluginupdater": ("Moje pluginy pre VU", "obchod s pluginmi a aktualizácie",
+   "Obchod s mojimi pluginmi: inštalácia nových pluginov, aktualizácie jedným OK a odinštalovanie. Nové verzie a pluginy ponúkne sám počas sledovania TV."),
+ "enigma2-plugin-extensions-pocasie": ("Počasie", "animované počasie, predpoveď a radar",
+   "Moderné počasie s kreslenou animovanou krajinou (dážď, sneh, búrky), predpoveďou na hodiny a dni, zrážkovým radarom, kvalitou ovzdušia a teplotou z vonkajšieho senzora Netatmo."),
+ "enigma2-plugin-extensions-farskeoznamy": ("Farské oznamy", "oznamy farnosti Chmeľnica",
+   "Týždenné farské oznamy, čítania a úmysly svätých omší farnosti Chmeľnica na celú obrazovku. Zväčšenie, posúvanie a upozornenie na nové oznamy počas TV."),
+ "enigma2-plugin-extensions-obecchmelnica": ("Obec Chmeľnica", "vývoz odpadu, úradná tabuľa, aktuality",
+   "Kalendár vývozu odpadu s pripomienkou večer predtým, úradná tabuľa s PDF prílohami na celú obrazovku, aktuality obce a úradné hodiny obecného úradu."),
+ "enigma2-plugin-extensions-unifiprotect": ("UniFi Protect", "kamery a udalosti UniFi Protect",
+   "Živý obraz a snímky z kamier UniFi Protect, mriežka kamier, zoznam udalostí a vyskakovacie okno pri pohybe alebo zvonení počas TV."),
+ "enigma2-plugin-extensions-fusionsolar": ("Huawei FusionSolar", "výroba a spotreba fotovoltiky",
+   "Prehľad fotovoltiky Huawei FusionSolar: aktuálna výroba, spotreba, batéria a denné štatistiky."),
+ "enigma2-plugin-extensions-filmdb": ("Filmová databáza", "filmy a seriály z TMDb",
+   "Informácie o filme alebo seriáli, ktorý práve beží: hodnotenie, obsah, herci a podobné tituly z databázy TMDb, na celú obrazovku."),
+ "enigma2-plugin-extensions-streamquality": ("Kvalita streamu", "bitrate a hodnotenie kvality programu",
+   "Ukazuje dátový tok (bitrate) obrazu a zvuku a hodnotí kvalitu programu. Voliteľný malý odznak v rohu obrazovky."),
+ "enigma2-plugin-extensions-homeycontrol": ("Homey ovládanie", "ovládanie zariadení Homey",
+   "Ovládanie svetiel a zariadení cez Homey priamo z prijímača."),
+ "enigma2-hdg17-menuicons-dominik": ("Ikony menu hd_glass17", "ikony hlavného menu",
+   "Farebné ikony do hlavného menu skinu hd_glass17 pre systémové položky a vlastné pluginy."),
 }
 CHANGES_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "changes.json")
 changes = json.load(open(CHANGES_FILE)) if os.path.isfile(CHANGES_FILE) else {}
@@ -35,8 +45,8 @@ for fn in sorted(os.listdir(FEED)):
     blk += ["MD5Sum: " + hashlib.md5(data).hexdigest(), "Size: %d" % len(data), "Filename: " + fn,
             "Description: " + fields.get("Description", pkg)]
     blocks.append("\n".join(blk))
-    name, about = META.get(pkg, (pkg, ""))
-    index[pkg] = {"name": name, "about": about, "version": fields["Version"], "changes": changes.get(pkg, {})}
+    name, short, about = META.get(pkg, (pkg, "", ""))
+    index[pkg] = {"name": name, "short": short, "about": about, "version": fields["Version"], "changes": changes.get(pkg, {})}
 txt = "\n\n".join(blocks) + "\n"
 open(os.path.join(FEED, "Packages"), "w").write(txt)
 with gzip.GzipFile(os.path.join(FEED, "Packages.gz"), "wb", mtime=0) as g:
