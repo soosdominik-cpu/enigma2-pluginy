@@ -55,15 +55,15 @@ Filename: enigma2-plugin-extensions-homeycontrol_1.0_all.ipk
 Description: Ovladanie zariadeni Homey Pro (Shelly a dalsie) z prijimaca Enigma2 cez lokalne Homey Web API.
 
 Package: enigma2-plugin-extensions-mojdom
-Version: 1.3
+Version: 1.3.1
 Depends: enigma2
 Recommends: python3-pillow
 Section: extra
 Architecture: all
 Maintainer: Claude
-MD5Sum: c0556ad13894ed21b836954cd2052368
-Size: 11592156
-Filename: enigma2-plugin-extensions-mojdom_1.3_all.ipk
+MD5Sum: 1f41cb01cbd034ffbde74d5035c241e4
+Size: 13139346
+Filename: enigma2-plugin-extensions-mojdom_1.3.1_all.ipk
 Description: Moj dom - ovladanie domu cez Homey (len pre pouzivatela Dominik)
 
 Package: enigma2-plugin-extensions-obecchmelnica
