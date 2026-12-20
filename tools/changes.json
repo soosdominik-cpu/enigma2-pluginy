@@ -4,7 +4,8 @@
  },
  "enigma2-plugin-extensions-pocasie": {
   "1.0.2": "Ostrejšie biele písmo.",
-  "1.0.3": "Vonkajšia teplota aj bez Homey: nový zdroj „Netatmo účet (cez internet)“. V nastaveniach sa zadá Client ID, Client secret a Refresh token z dev.netatmo.com (alebo príkazom netatmo_login.py v PuTTY), ŽLTÉ otestuje pripojenie a vyberie vonkajší modul. Prihlásenie sa obnovuje samo. Pri Homey sa nič nemení."
+  "1.0.3": "Vonkajšia teplota aj bez Homey: nový zdroj „Netatmo účet (cez internet)“. V nastaveniach sa zadá Client ID, Client secret a Refresh token z dev.netatmo.com (alebo príkazom netatmo_login.py v PuTTY), ŽLTÉ otestuje pripojenie a vyberie vonkajší modul. Prihlásenie sa obnovuje samo. Pri Homey sa nič nemení.",
+  "1.0.4": "Netatmo účet: prihlasovací príkaz netatmo_login.py po vložení tajných údajov ukáže kontrolu (začiatok, koniec a dĺžku), upozorní na zámenu Client ID a secretu alebo Access tokenu a odstráni úvodzovky a medzery. Obsahuje aj všetko z 1.0.3 (vonkajšia teplota z Netatmo účtu bez Homey)."
  },
  "enigma2-plugin-extensions-pluginupdater": {
   "2.0": "Nový moderný obchod „Moje pluginy pre VU“: karty Aktualizácie / Nové / Nainštalované, ikony, popisy, odinštalovanie a ponuka nových pluginov."
