@@ -36,6 +36,16 @@
   "version": "1.0",
   "changes": {}
  },
+ "enigma2-plugin-extensions-mojdom": {
+  "name": "Môj dom",
+  "short": "ovládanie domu cez Homey – len pre Dominika",
+  "about": "Aplikácia určená pre používateľa Dominik. Ovládanie domu cez Homey Pro: prehľad domu, miestnosti so svetlami, žalúziami a zásuvkami, tok energie z fotovoltiky a batérie s grafom, kúrenie Viessmann, bezpečnosť (zámok s PIN, ventily, okná, hlásiče) a upozornenia počas TV (dopratá práčka, otvorené okno pri kúrení, poplach).",
+  "version": "1.0",
+  "changes": {
+   "1.0": "Prvá verzia: Prehľad, Miestnosti, Energia, Kúrenie a Bezpečnosť, ovládanie svetiel, jasu, žalúzií, zásuviek, termostatu a režimov kúrenia, zámok a ventily chránené PIN-om, graf energie po hodinách/dňoch a upozornenia počas TV."
+  },
+  "only": "Dominik"
+ },
  "enigma2-plugin-extensions-obecchmelnica": {
   "name": "Obec Chmeľnica",
   "short": "vývoz odpadu, úradná tabuľa, aktuality",
@@ -50,9 +60,10 @@
   "name": "Moje pluginy pre VU",
   "short": "obchod s pluginmi a aktualizácie",
   "about": "Obchod s mojimi pluginmi: inštalácia nových pluginov, aktualizácie jedným OK a odinštalovanie. Nové verzie a pluginy ponúkne sám počas sledovania TV.",
-  "version": "2.0",
+  "version": "2.1",
   "changes": {
-   "2.0": "Nový moderný obchod „Moje pluginy pre VU“: karty Aktualizácie / Nové / Nainštalované, ikony, popisy, odinštalovanie a ponuka nových pluginov."
+   "2.0": "Nový moderný obchod „Moje pluginy pre VU“: karty Aktualizácie / Nové / Nainštalované, ikony, popisy, odinštalovanie a ponuka nových pluginov.",
+   "2.1": "Aplikácie určené len pre jedného používateľa sú v obchode označené („LEN PRE POUŽÍVATEĽA …“), neponúkajú sa automaticky ako nový plugin a pred inštaláciou sa zobrazí upozornenie. Takéto aplikácie sú na karte Nové na konci a nezapočítavajú sa do počtu nových."
   }
  },
  "enigma2-plugin-extensions-pocasie": {

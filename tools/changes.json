@@ -8,7 +8,8 @@
   "1.0.4": "Netatmo účet: prihlasovací príkaz netatmo_login.py po vložení tajných údajov ukáže kontrolu (začiatok, koniec a dĺžku), upozorní na zámenu Client ID a secretu alebo Access tokenu a odstráni úvodzovky a medzery. Obsahuje aj všetko z 1.0.3 (vonkajšia teplota z Netatmo účtu bez Homey)."
  },
  "enigma2-plugin-extensions-pluginupdater": {
-  "2.0": "Nový moderný obchod „Moje pluginy pre VU“: karty Aktualizácie / Nové / Nainštalované, ikony, popisy, odinštalovanie a ponuka nových pluginov."
+  "2.0": "Nový moderný obchod „Moje pluginy pre VU“: karty Aktualizácie / Nové / Nainštalované, ikony, popisy, odinštalovanie a ponuka nových pluginov.",
+  "2.1": "Aplikácie určené len pre jedného používateľa sú v obchode označené („LEN PRE POUŽÍVATEĽA …“), neponúkajú sa automaticky ako nový plugin a pred inštaláciou sa zobrazí upozornenie. Takéto aplikácie sú na karte Nové na konci a nezapočítavajú sa do počtu nových."
  },
  "enigma2-plugin-extensions-obecchmelnica": {
   "1.1": "PDF prílohy z úradnej tabule sa dajú čítať na TV – strany, posúvanie, zväčšenie.",
@@ -17,5 +18,8 @@
  "enigma2-plugin-extensions-unifiprotect": {
   "2.1": "Upozornenia len z vybraných kamier: v nastaveniach riadok „UPOZORNENIA: z ktorých kamier“ (všetky / len vybrané), OK alebo ŽLTÉ otvorí zoznam kamier – OK zapne/vypne kameru, ◄ ► nastaví, čo z nej hlásiť (všetky udalosti, len osoba a zvonček, len zvonček). Oprava: vypnutie všetkých kamier už neznamená „všetky kamery“.",
   "2.1.1": "Oprava pádu (modrá obrazovka) pri otvorení zoznamu „Kamery pre upozornenia“. Obsahuje všetko z 2.1: upozornenia len z vybraných kamier a pri každej kamere výber, čo hlásiť."
+ },
+ "enigma2-plugin-extensions-mojdom": {
+  "1.0": "Prvá verzia: Prehľad, Miestnosti, Energia, Kúrenie a Bezpečnosť, ovládanie svetiel, jasu, žalúzií, zásuviek, termostatu a režimov kúrenia, zámok a ventily chránené PIN-om, graf energie po hodinách/dňoch a upozornenia počas TV."
  }
 }

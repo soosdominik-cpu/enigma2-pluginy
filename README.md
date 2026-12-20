@@ -8,6 +8,7 @@ Vlastné pluginy pre prijímače VU+ s OpenATV 7/8 (Python 3) a zdroj ich aktual
 | Farské oznamy | Oznamy farnosti Chmeľnica na celú obrazovku |
 | Obec Chmeľnica | Vývoz odpadu, úradná tabuľa a aktuality obce |
 | UniFi Protect | Kamery UniFi Protect |
+| Môj dom | Ovládanie domu cez Homey – **aplikácia určená len pre používateľa Dominik** |
 | Huawei FusionSolar | Fotovoltika |
 | Filmová databáza | Filmy a seriály z TMDb |
 | Kvalita streamu | Bitrate a kvalita programu |

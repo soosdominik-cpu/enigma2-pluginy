@@ -23,6 +23,11 @@ META = {
  "enigma2-hdg17-menuicons-dominik": ("Ikony menu hd_glass17", "ikony hlavného menu",
    "Farebné ikony do hlavného menu skinu hd_glass17 pre systémové položky a vlastné pluginy."),
 }
+META["enigma2-plugin-extensions-mojdom"] = ("Môj dom", "ovládanie domu cez Homey – len pre Dominika",
+   "Aplikácia určená pre používateľa Dominik. Ovládanie domu cez Homey Pro: prehľad domu, miestnosti so svetlami, "
+   "žalúziami a zásuvkami, tok energie z fotovoltiky a batérie s grafom, kúrenie Viessmann, bezpečnosť (zámok s PIN, "
+   "ventily, okná, hlásiče) a upozornenia počas TV (dopratá práčka, otvorené okno pri kúrení, poplach).")
+ONLY = {"enigma2-plugin-extensions-mojdom": "Dominik"}
 CHANGES_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "changes.json")
 changes = json.load(open(CHANGES_FILE)) if os.path.isfile(CHANGES_FILE) else {}
 blocks, index = [], {}
@@ -47,6 +52,8 @@ for fn in sorted(os.listdir(FEED)):
     blocks.append("\n".join(blk))
     name, short, about = META.get(pkg, (pkg, "", ""))
     index[pkg] = {"name": name, "short": short, "about": about, "version": fields["Version"], "changes": changes.get(pkg, {})}
+    if pkg in ONLY:
+        index[pkg]["only"] = ONLY[pkg]
 txt = "\n\n".join(blocks) + "\n"
 open(os.path.join(FEED, "Packages"), "w").write(txt)
 with gzip.GzipFile(os.path.join(FEED, "Packages.gz"), "wb", mtime=0) as g:
