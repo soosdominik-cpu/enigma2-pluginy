@@ -40,12 +40,13 @@
   "name": "Môj dom",
   "short": "ovládanie domu cez Homey – len pre Dominika",
   "about": "Aplikácia určená pre používateľa Dominik. Ovládanie domu cez Homey Pro: prehľad domu, miestnosti so svetlami, žalúziami a zásuvkami, tok energie z fotovoltiky a batérie s grafom, kúrenie Viessmann, bezpečnosť (zámok s PIN, ventily, okná, hlásiče) a upozornenia počas TV (dopratá práčka, otvorené okno pri kúrení, poplach).",
-  "version": "1.2",
+  "version": "1.3",
   "changes": {
    "1.0": "Prvá verzia: Prehľad, Miestnosti, Energia, Kúrenie a Bezpečnosť, ovládanie svetiel, jasu, žalúzií, zásuviek, termostatu a režimov kúrenia, zámok a ventily chránené PIN-om, graf energie po hodinách/dňoch a upozornenia počas TV.",
    "1.1": "Nová karta Kúrenie s kotlom Viessmann: animovaný kotol (plameň pri horení, žiariace rúrky, tečúca voda k vykurovaniu a TÚV, točiace sa čerpadlo), vonkajšia teplota, izba, modulácia, stav systému, plyn dnes/mesiac/rok aj v eurách, elektrina, graf plynu za 7 dní, tlačidlo Ohriať vodu teraz, prepínače Komfort a Eko, výber režimu a teploty TÚV. Ovládanie len šípkami a OK. Nové upozornenia: teplá voda vychladla (OK spustí ohrev), kotol odpojený, hrozí mráz. Oprava: plyn sa ukazoval v m³, správne je kWh.",
    "1.1.1": "Cena plynu podľa faktúry SPP (tarifa D2, 2026): 0,0543 € za kWh s DPH (dodávka, distribúcia, preprava, sezónnosť) a mesačné poplatky 8,88 € s DPH, ktoré sa pripočítavajú pomerne k dňom. Obe hodnoty sa dajú zmeniť v nastaveniach.",
-   "1.2": "Nový animovaný tok energie (solárny panel so slnkom alebo mesiacom, batéria podľa nabitia, dom, stĺp siete, tečúce bodky podľa smeru energie a pás „koľko spotreby kryje slnko a batéria“). Celé ovládanie len šípkami a OK: ▲ z najvyššieho prvku prejde na záložky, ◄ ► vyberie záložku, OK ju otvorí; deň/týždeň/mesiac ako tlačidlá; jas a žalúzie cez tlačidlá v okne; PIN cez klávesnicu na obrazovke; Uložiť ako riadok v zoznamoch a nastaveniach."
+   "1.2": "Nový animovaný tok energie (solárny panel so slnkom alebo mesiacom, batéria podľa nabitia, dom, stĺp siete, tečúce bodky podľa smeru energie a pás „koľko spotreby kryje slnko a batéria“). Celé ovládanie len šípkami a OK: ▲ z najvyššieho prvku prejde na záložky, ◄ ► vyberie záložku, OK ju otvorí; deň/týždeň/mesiac ako tlačidlá; jas a žalúzie cez tlačidlá v okne; PIN cez klávesnicu na obrazovke; Uložiť ako riadok v zoznamoch a nastaveniach.",
+   "1.3": "Nová záložka Satelit (tlačidlo 6): parabola s 8 LNB, 16 káblov do multiswitchu EMP-Centauri a odtiaľ do izieb (Obývačka – VU+ Solo 4K, Sebko a Filipko – VU+ Zero 4K). Signál tečie len do izby, kde je prijímač zapnutý; plynulá animácia 20 snímok za sekundu. Pri obývačke program, relácia a priebeh. Počasie na parabole: keď prší alebo sneží, padá dážď alebo sneh, pri snežení sa na parabole drží sneh a pri silnom snežení alebo daždi upozornenie, že signál môže vypadávať. OK na izbe zobrazí podrobnosti."
   },
   "only": "Dominik"
  },
