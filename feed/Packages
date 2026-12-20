@@ -100,12 +100,12 @@ Filename: enigma2-plugin-extensions-streamquality_1.0.1_all.ipk
 Description: Kvalita streamu - bitrate a hodnotenie kvality programu, panel, rohovy odznak a upozornenie.
 
 Package: enigma2-plugin-extensions-unifiprotect
-Version: 2.0
+Version: 2.1
 Depends: enigma2
 Section: extra
 Architecture: all
 Maintainer: UniFi Protect Plugin <unifiprotect@localhost>
-MD5Sum: 13d063152b8f70037741c7d3a32a15aa
-Size: 169818
-Filename: enigma2-plugin-extensions-unifiprotect_2.0_all.ipk
+MD5Sum: 45b2adf87afe1b7a13b69e088a104ac2
+Size: 170776
+Filename: enigma2-plugin-extensions-unifiprotect_2.1_all.ipk
 Description: Kamery UniFi Protect na Enigma2 - mriezka kamier, zivy obraz, udalosti a upozornenia pocas TV (Integration API).
