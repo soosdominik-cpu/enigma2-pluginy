@@ -70,11 +70,12 @@
   "name": "Počasie",
   "short": "animované počasie, predpoveď a radar",
   "about": "Moderné počasie s kreslenou animovanou krajinou (dážď, sneh, búrky), predpoveďou na hodiny a dni, zrážkovým radarom, kvalitou ovzdušia a teplotou z vonkajšieho senzora Netatmo.",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "changes": {
    "1.0.2": "Ostrejšie biele písmo.",
    "1.0.3": "Vonkajšia teplota aj bez Homey: nový zdroj „Netatmo účet (cez internet)“. V nastaveniach sa zadá Client ID, Client secret a Refresh token z dev.netatmo.com (alebo príkazom netatmo_login.py v PuTTY), ŽLTÉ otestuje pripojenie a vyberie vonkajší modul. Prihlásenie sa obnovuje samo. Pri Homey sa nič nemení.",
-   "1.0.4": "Netatmo účet: prihlasovací príkaz netatmo_login.py po vložení tajných údajov ukáže kontrolu (začiatok, koniec a dĺžku), upozorní na zámenu Client ID a secretu alebo Access tokenu a odstráni úvodzovky a medzery. Obsahuje aj všetko z 1.0.3 (vonkajšia teplota z Netatmo účtu bez Homey)."
+   "1.0.4": "Netatmo účet: prihlasovací príkaz netatmo_login.py po vložení tajných údajov ukáže kontrolu (začiatok, koniec a dĺžku), upozorní na zámenu Client ID a secretu alebo Access tokenu a odstráni úvodzovky a medzery. Obsahuje aj všetko z 1.0.3 (vonkajšia teplota z Netatmo účtu bez Homey).",
+   "1.0.5": "Nový widget v infobare – animovaná karta: deň, mesto, veľká animovaná ikona (slnko s lúčmi, plávajúce mraky, padajúci dážď a sneh, blesky), teplota vonku, popis počasia a predpoveď na 6 dní. Farba karty sa mení podľa počasia a dennej doby. Veľkosť (malý / stredný / veľký) a poloha sa nastavia v Nastavenia → WIDGET V INFOBARE; pôvodný malý widget je voľba „Klasický malý“. Karta potrebuje balík python3-pillow (nainštaluje sa automaticky)."
   }
  },
  "enigma2-plugin-extensions-streamquality": {

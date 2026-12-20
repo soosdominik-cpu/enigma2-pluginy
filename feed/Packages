@@ -90,14 +90,15 @@ Filename: enigma2-plugin-extensions-pluginupdater_2.1_all.ipk
 Description: Moje pluginy pre VU - obchod s pluginmi a aktualizacie z GitHubu
 
 Package: enigma2-plugin-extensions-pocasie
-Version: 1.0.4
+Version: 1.0.5
 Depends: enigma2
+Recommends: python3-pillow
 Section: extra
 Architecture: all
 Maintainer: Pocasie Plugin <pocasie@localhost>
-MD5Sum: 40f6c7fd00a7547321348cf90deacb4e
-Size: 22483022
-Filename: enigma2-plugin-extensions-pocasie_1.0.4_all.ipk
+MD5Sum: 82f6d6b47cd87d87ff0ca6c1ec1bf03c
+Size: 22429456
+Filename: enigma2-plugin-extensions-pocasie_1.0.5_all.ipk
 Description: Pocasie - animovana kreslena krajina, Netatmo cez Homey alebo Netatmo ucet, predpoved Open-Meteo, radar RainViewer, ovzdusie a pel, widget v infobare a upozornenia.
 
 Package: enigma2-plugin-extensions-streamquality
