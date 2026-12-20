@@ -23,7 +23,10 @@ import time
 import urllib.request
 
 BASE = "https://www.chmelnica.sk"
-LISTS = ["/uradna-tabula/", "/aktuality/"]
+LISTS = ["/uradna-tabula/", "/aktuality/", "/zapisnice-a-uznesenia/",
+         "/verejny-register-odberatelskych-vztahov/",                      # najnovšie zmluvy, faktúry, objednávky
+         "/verejny-register-odberatelskych-vztahov/?s_type=0",              # zmluvy
+         "/verejny-register-odberatelskych-vztahov/?s_type=0&documentsPage=2"]
 WIDTH = 1600
 MAX_PAGES = 40
 MAX_BYTES = 40 * 1024 * 1024
@@ -55,7 +58,7 @@ def articles():
         except Exception as e:
             print("zoznam %s: %s" % (path, e))
             continue
-        for href in re.findall(r'href="(/article-item-sk/[^"]+)"', page):
+        for href in re.findall(r'href="(/article-item-sk/[^"]+|/verejny-register-odberatelskych-vztahov/\d+/)"', page):
             u = absolute(href)
             if u not in seen:
                 seen.append(u)

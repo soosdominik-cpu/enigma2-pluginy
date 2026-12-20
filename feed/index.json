@@ -40,9 +40,10 @@
   "name": "Obec Chmeľnica",
   "short": "vývoz odpadu, úradná tabuľa, aktuality",
   "about": "Kalendár vývozu odpadu s pripomienkou večer predtým, úradná tabuľa s PDF prílohami na celú obrazovku, aktuality obce a úradné hodiny obecného úradu.",
-  "version": "1.1",
+  "version": "1.2",
   "changes": {
-   "1.1": "PDF prílohy z úradnej tabule sa dajú čítať na TV – strany, posúvanie, zväčšenie."
+   "1.1": "PDF prílohy z úradnej tabule sa dajú čítať na TV – strany, posúvanie, zväčšenie.",
+   "1.2": "Nová karta Zápisnice: zápisnice a uznesenia z obecného zastupiteľstva aj s PDF na celú obrazovku. Nová karta Register: zmluvy, faktúry a objednávky obce so sumou, partnerom a dátumami; šípkami ◄ ► filter Zmluvy/Faktúry/Objednávky, staršie záznamy sa načítajú na konci zoznamu, PDF zmlúv na celú obrazovku. Upozornenie na novú zápisnicu počas TV. Ovládanie: farebné tlačidlá a 1–5 prepínajú karty, MENU = nastavenia, INFO = obnoviť."
   }
  },
  "enigma2-plugin-extensions-pluginupdater": {
