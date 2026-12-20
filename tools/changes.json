@@ -1,0 +1,14 @@
+{
+ "enigma2-plugin-extensions-farskeoznamy": {
+  "1.1": "Zväčšenú stranu je možné posúvať šípkami ▲▼, posuvník, nové nastavenia zväčšenia."
+ },
+ "enigma2-plugin-extensions-pocasie": {
+  "1.0.2": "Ostrejšie biele písmo."
+ },
+ "enigma2-plugin-extensions-pluginupdater": {
+  "1.0": "Prvá verzia."
+ },
+ "enigma2-plugin-extensions-obecchmelnica": {
+  "1.1": "PDF prílohy z úradnej tabule sa dajú čítať na TV – strany, posúvanie, zväčšenie."
+ }
+}

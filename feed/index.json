@@ -34,8 +34,10 @@
  "enigma2-plugin-extensions-obecchmelnica": {
   "name": "Obec Chmeľnica",
   "about": "Vývoz odpadu, úradná tabuľa a aktuality obce.",
-  "version": "1.0",
-  "changes": {}
+  "version": "1.1",
+  "changes": {
+   "1.1": "PDF prílohy z úradnej tabule sa dajú čítať na TV – strany, posúvanie, zväčšenie."
+  }
  },
  "enigma2-plugin-extensions-pluginupdater": {
   "name": "Aktualizácie pluginov",

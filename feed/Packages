@@ -55,14 +55,15 @@ Filename: enigma2-plugin-extensions-homeycontrol_1.0_all.ipk
 Description: Ovladanie zariadeni Homey Pro (Shelly a dalsie) z prijimaca Enigma2 cez lokalne Homey Web API.
 
 Package: enigma2-plugin-extensions-obecchmelnica
-Version: 1.0
+Version: 1.1
 Depends: enigma2
+Recommends: python3-pillow
 Section: extra
 Architecture: all
 Maintainer: Claude
-MD5Sum: c5639c96466b6a9ea59765c6f3226721
-Size: 535834
-Filename: enigma2-plugin-extensions-obecchmelnica_1.0_all.ipk
+MD5Sum: 123ba6e189e6f5c95e9dbb356fbc2b22
+Size: 540474
+Filename: enigma2-plugin-extensions-obecchmelnica_1.1_all.ipk
 Description: Obec Chmelnica - vyvoz odpadu, uradna tabula a aktuality
 
 Package: enigma2-plugin-extensions-pluginupdater
