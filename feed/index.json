@@ -137,9 +137,10 @@
   "name": "VU+ Doktor",
   "short": "zdravie prijímača, diagnostika a opravy",
   "about": "Stará sa o prijímač: skóre zdravia, procesor, pamäť, teplota a flash s grafmi, 12 diagnostických testov (pády Enigma2 a ich príčina, únik pamäte, čas, sieť, tunery, OScam, balíky, EPG, záloha), bezpečné automatické opravy, nočná údržba, voliteľný AI asistent a záložka Prijímače v dome s tokom signálu z paraboly cez multiswitch do izieb.",
-  "version": "1.0",
+  "version": "1.0.1",
   "changes": {
-   "1.0": "Prvá verzia: Prehľad (skóre zdravia, procesor, pamäť RAM, teplota, flash s grafmi za 3 dni, malé karty Internet, Čas, Tunery, OScam, Záloha, Moje pluginy), Diagnostika s 12 testami a opravami (OK opraví vybranú vec, ZELENÉ opraví všetko bezpečné, vypnutie pluginu či reset EPG sa vždy pýta), nočná údržba, záloha nastavení, upozornenia počas TV, voliteľný AI asistent (Claude, vlastný API kľúč) a záložka Prijímače v dome: sám nájde prijímače v sieti a ukáže tok signálu z paraboly cez multiswitch do izieb, kde je zapnutý prijímač."
+   "1.0": "Prvá verzia: Prehľad (skóre zdravia, procesor, pamäť RAM, teplota, flash s grafmi za 3 dni, malé karty Internet, Čas, Tunery, OScam, Záloha, Moje pluginy), Diagnostika s 12 testami a opravami (OK opraví vybranú vec, ZELENÉ opraví všetko bezpečné, vypnutie pluginu či reset EPG sa vždy pýta), nočná údržba, záloha nastavení, upozornenia počas TV, voliteľný AI asistent (Claude, vlastný API kľúč) a záložka Prijímače v dome: sám nájde prijímače v sieti a ukáže tok signálu z paraboly cez multiswitch do izieb, kde je zapnutý prijímač.",
+   "1.0.1": "Oprava: v záložke Prijímače v dome netiekol signál z multiswitchu do izieb so zapnutým prijímačom (najmä po opätovnom otvorení záložky). Teraz signál tečie do každej izby, kde prijímač beží."
   }
  }
 }
