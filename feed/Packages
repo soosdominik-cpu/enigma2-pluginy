@@ -1,13 +1,13 @@
 Package: enigma2-hdg17-menuicons-dominik
-Version: 1.0
-Depends: enigma2
+Version: 2.0
+Depends: enigma2, python3-core
 Section: extra
 Architecture: all
-Maintainer: FusionSolar Plugin <fusionsolar@localhost>
-MD5Sum: ee7ac160588db3e9bcc5ad7f6b113015
-Size: 550896
-Filename: enigma2-hdg17-menuicons_1.0_all.ipk
-Description: Ikony hlavneho menu pre skin hd_glass17 (Informacie, Casovace, Pluginy, Nastavenia, BoxTV, vyhladavania, Huawei FusionSolar, Vypnutie).
+Maintainer: Dominik
+MD5Sum: a1e9abe9a5a638413d733f9ec737ce13
+Size: 2513734
+Filename: enigma2-hdg17-menuicons_2.0_all.ipk
+Description: Ikony menu pre skin hd_glass17 - hlavne menu aj vsetky podmenu, aj polozky z pluginov (namiesto otaznika).
 
 Package: enigma2-plugin-extensions-farskeoznamy
 Version: 1.1

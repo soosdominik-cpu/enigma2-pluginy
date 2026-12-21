@@ -20,8 +20,8 @@ META = {
    "Ukazuje dátový tok (bitrate) obrazu a zvuku a hodnotí kvalitu programu. Voliteľný malý odznak v rohu obrazovky."),
  "enigma2-plugin-extensions-homeycontrol": ("Homey ovládanie", "ovládanie zariadení Homey",
    "Ovládanie svetiel a zariadení cez Homey priamo z prijímača."),
- "enigma2-hdg17-menuicons-dominik": ("Ikony menu hd_glass17", "ikony hlavného menu",
-   "Farebné ikony do hlavného menu skinu hd_glass17 pre systémové položky a vlastné pluginy."),
+ "enigma2-hdg17-menuicons-dominik": ("Ikony menu hd_glass17", "ikony pre celé menu, bez otáznikov",
+   "Farebné ikony pre celé menu skinu hd_glass17 – hlavné menu aj všetky podmenu (asi 140 položiek, 41 druhov ikon). Položkám z pluginov po štarte doplní vhodnú ikonu podľa názvu, takže sa už nikde neukáže otáznik."),
 }
 META["enigma2-plugin-extensions-mojdom"] = ("Môj dom", "ovládanie domu cez Homey – len pre Dominika",
    "Aplikácia určená pre používateľa Dominik. Ovládanie domu cez Homey Pro: prehľad domu, miestnosti so svetlami, "

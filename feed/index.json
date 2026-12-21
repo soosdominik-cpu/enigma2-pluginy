@@ -1,10 +1,12 @@
 {
  "enigma2-hdg17-menuicons-dominik": {
   "name": "Ikony menu hd_glass17",
-  "short": "ikony hlavného menu",
-  "about": "Farebné ikony do hlavného menu skinu hd_glass17 pre systémové položky a vlastné pluginy.",
-  "version": "1.0",
-  "changes": {}
+  "short": "ikony pre celé menu, bez otáznikov",
+  "about": "Farebné ikony pre celé menu skinu hd_glass17 – hlavné menu aj všetky podmenu (asi 140 položiek, 41 druhov ikon). Položkám z pluginov po štarte doplní vhodnú ikonu podľa názvu, takže sa už nikde neukáže otáznik.",
+  "version": "2.0",
+  "changes": {
+   "2.0": "Ikony do všetkých podmenu: Nastavenia, Systém, Informácie, Vyhľadávanie, Vypnutie… (asi 140 položiek OpenATV, 41 druhov ikon v rovnakom lesklom štýle). Položkám z pluginov sa po štarte prijímača doplní ikona podľa názvu (vyhľadávanie = lupa, nastavenia = koliesko, inak skladačka). Namiesto otáznika teda všade ikona. Existujúce ikony skinu sa nemenia."
+  }
  },
  "enigma2-plugin-extensions-farskeoznamy": {
   "name": "Farské oznamy",
