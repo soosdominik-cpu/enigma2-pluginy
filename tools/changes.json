@@ -10,7 +10,8 @@
   "1.0.6": "Predpoveď zo SHMÚ: dnes a najbližšie 3 dni z modelu ALADIN/SHMU (opendata.shmu.sk), ďalšie dni z ECMWF (Open-Meteo); zdroj sa dá zmeniť v nastaveniach (PREDPOVEĎ: zdroj). Oficiálne výstrahy SHMÚ pre tvoj okres – upozornenie počas TV a farebný pás na karte. Animované sú aj ikony predpovede na ďalšie dni. Vonkajšia teplota ostáva z Netatma. Obsahuje aj animovanú kartu z verzie 1.0.5.",
   "1.0.7": "Plynulý dážď a sneh: 24 snímok namiesto 10, kvapky s rozmazaním pohybu, zrážky len nad panelmi a plynulo sa strácajú k lúke. Polovica prekresľovania obrazovky – menej sekania a menej „načítavacej“ ikonky.",
   "1.0.8": "Vlnky na jazere sa už nekreslia cez domček, stromy, plot a lúku – len na vodu, a sú jemnejšie.",
-  "1.0.9": "Oprava: cez stĺpce teplôt na 7 dní, čiary grafov a stmavenie obrazovky už nepresvitá bežiaci TV program – polopriehľadné prvky sa teraz miešajú s krajinou, nie s obrazom z televízie."
+  "1.0.9": "Oprava: cez stĺpce teplôt na 7 dní, čiary grafov a stmavenie obrazovky už nepresvitá bežiaci TV program – polopriehľadné prvky sa teraz miešajú s krajinou, nie s obrazom z televízie.",
+  "1.0.10": "Nový malý widget v infobare namiesto klasického: štvorcová karta so zaoblenými rohmi – deň, veľká teplota, najnižšia/najvyššia teplota dňa a animovaná ikona vpravo dole (noc s mesiacom a hviezdami, slnko, dážď, sneh, búrka, hmla, oblaky). Farba karty sa mení podľa počasia. Veľká karta s predpoveďou ostáva bez zmeny. Zapína sa v Nastavenia → Widget v infobare: vzhľad → Malá karta (animovaná)."
  },
  "enigma2-plugin-extensions-pluginupdater": {
   "2.0": "Nový moderný obchod „Moje pluginy pre VU“: karty Aktualizácie / Nové / Nainštalované, ikony, popisy, odinštalovanie a ponuka nových pluginov.",
