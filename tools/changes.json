@@ -33,6 +33,7 @@
  },
  "enigma2-plugin-extensions-techmagazin": {
   "1.0": "Prvá verzia: 14 domácich a zahraničných webov (satelit, smarthome, mobily, technológie), automatický preklad do slovenčiny priamo na prijímači, „Týka sa ťa“ podľa tvojich zariadení, celý preklad článku, QR kód do mobilu, uložené články, ranný prehľad a dôležité správy počas TV. V hlavnom menu sa dá zapnúť v nastaveniach.",
-  "1.0.1": "Rubriky vybrané šípkou ▲ sú dobre viditeľné (zlatá rubrika a nápoveda ◄► / ▼). Šípkou ► z najpravejšieho článku prejdeš na ďalšiu stranu, šípkou ◄ z najľavejšieho späť."
+  "1.0.1": "Rubriky vybrané šípkou ▲ sú dobre viditeľné (zlatá rubrika a nápoveda ◄► / ▼). Šípkou ► z najpravejšieho článku prejdeš na ďalšiu stranu, šípkou ◄ z najľavejšieho späť.",
+  "1.0.2": "„Týka sa ťa“ je teraz spoločné pre všetky prijímače – jeden zoznam zariadení a služieb (VU+, OpenATV, OScam, Skylink, Homey, Shelly, Viessmann, Netatmo, UniFi, FusionSolar, Samsung, Galaxy Z Fold…). Voľba Profil zariadení zrušená."
  }
 }
