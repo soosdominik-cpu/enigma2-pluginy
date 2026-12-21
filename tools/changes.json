@@ -8,7 +8,8 @@
   "1.0.4": "Netatmo účet: prihlasovací príkaz netatmo_login.py po vložení tajných údajov ukáže kontrolu (začiatok, koniec a dĺžku), upozorní na zámenu Client ID a secretu alebo Access tokenu a odstráni úvodzovky a medzery. Obsahuje aj všetko z 1.0.3 (vonkajšia teplota z Netatmo účtu bez Homey).",
   "1.0.5": "Nový widget v infobare – animovaná karta: deň, mesto, veľká animovaná ikona (slnko s lúčmi, plávajúce mraky, padajúci dážď a sneh, blesky), teplota vonku, popis počasia a predpoveď na 6 dní. Farba karty sa mení podľa počasia a dennej doby. Veľkosť (malý / stredný / veľký) a poloha sa nastavia v Nastavenia → WIDGET V INFOBARE; pôvodný malý widget je voľba „Klasický malý“. Karta potrebuje balík python3-pillow (nainštaluje sa automaticky).",
   "1.0.6": "Predpoveď zo SHMÚ: dnes a najbližšie 3 dni z modelu ALADIN/SHMU (opendata.shmu.sk), ďalšie dni z ECMWF (Open-Meteo); zdroj sa dá zmeniť v nastaveniach (PREDPOVEĎ: zdroj). Oficiálne výstrahy SHMÚ pre tvoj okres – upozornenie počas TV a farebný pás na karte. Animované sú aj ikony predpovede na ďalšie dni. Vonkajšia teplota ostáva z Netatma. Obsahuje aj animovanú kartu z verzie 1.0.5.",
-  "1.0.7": "Plynulý dážď a sneh: 24 snímok namiesto 10, kvapky s rozmazaním pohybu, zrážky len nad panelmi a plynulo sa strácajú k lúke. Polovica prekresľovania obrazovky – menej sekania a menej „načítavacej“ ikonky."
+  "1.0.7": "Plynulý dážď a sneh: 24 snímok namiesto 10, kvapky s rozmazaním pohybu, zrážky len nad panelmi a plynulo sa strácajú k lúke. Polovica prekresľovania obrazovky – menej sekania a menej „načítavacej“ ikonky.",
+  "1.0.8": "Vlnky na jazere sa už nekreslia cez domček, stromy, plot a lúku – len na vodu, a sú jemnejšie."
  },
  "enigma2-plugin-extensions-pluginupdater": {
   "2.0": "Nový moderný obchod „Moje pluginy pre VU“: karty Aktualizácie / Nové / Nainštalované, ikony, popisy, odinštalovanie a ponuka nových pluginov.",
