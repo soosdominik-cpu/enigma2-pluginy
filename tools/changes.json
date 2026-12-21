@@ -32,6 +32,7 @@
   "1.3.3": "Kúrenie: vonkajšia teplota sa berie zo snímača kotla (Viessmann). Netatmo sa použije len vtedy, keď kotol vonkajšiu teplotu nehlási."
  },
  "enigma2-plugin-extensions-techmagazin": {
-  "1.0": "Prvá verzia: 14 domácich a zahraničných webov (satelit, smarthome, mobily, technológie), automatický preklad do slovenčiny priamo na prijímači, „Týka sa ťa“ podľa tvojich zariadení, celý preklad článku, QR kód do mobilu, uložené články, ranný prehľad a dôležité správy počas TV. V hlavnom menu sa dá zapnúť v nastaveniach."
+  "1.0": "Prvá verzia: 14 domácich a zahraničných webov (satelit, smarthome, mobily, technológie), automatický preklad do slovenčiny priamo na prijímači, „Týka sa ťa“ podľa tvojich zariadení, celý preklad článku, QR kód do mobilu, uložené články, ranný prehľad a dôležité správy počas TV. V hlavnom menu sa dá zapnúť v nastaveniach.",
+  "1.0.1": "Rubriky vybrané šípkou ▲ sú dobre viditeľné (zlatá rubrika a nápoveda ◄► / ▼). Šípkou ► z najpravejšieho článku prejdeš na ďalšiu stranu, šípkou ◄ z najľavejšieho späť."
  }
 }
