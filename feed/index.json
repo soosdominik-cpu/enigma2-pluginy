@@ -116,5 +116,14 @@
    "2.1": "Upozornenia len z vybraných kamier: v nastaveniach riadok „UPOZORNENIA: z ktorých kamier“ (všetky / len vybrané), OK alebo ŽLTÉ otvorí zoznam kamier – OK zapne/vypne kameru, ◄ ► nastaví, čo z nej hlásiť (všetky udalosti, len osoba a zvonček, len zvonček). Oprava: vypnutie všetkých kamier už neznamená „všetky kamery“.",
    "2.1.1": "Oprava pádu (modrá obrazovka) pri otvorení zoznamu „Kamery pre upozornenia“. Obsahuje všetko z 2.1: upozornenia len z vybraných kamier a pri každej kamere výber, čo hlásiť."
   }
+ },
+ "enigma2-plugin-extensions-vudoktor": {
+  "name": "VU+ Doktor",
+  "short": "zdravie prijímača, diagnostika a opravy",
+  "about": "Stará sa o prijímač: skóre zdravia, procesor, pamäť, teplota a flash s grafmi, 12 diagnostických testov (pády Enigma2 a ich príčina, únik pamäte, čas, sieť, tunery, OScam, balíky, EPG, záloha), bezpečné automatické opravy, nočná údržba, voliteľný AI asistent a záložka Prijímače v dome s tokom signálu z paraboly cez multiswitch do izieb.",
+  "version": "1.0",
+  "changes": {
+   "1.0": "Prvá verzia: Prehľad (skóre zdravia, procesor, pamäť RAM, teplota, flash s grafmi za 3 dni, malé karty Internet, Čas, Tunery, OScam, Záloha, Moje pluginy), Diagnostika s 12 testami a opravami (OK opraví vybranú vec, ZELENÉ opraví všetko bezpečné, vypnutie pluginu či reset EPG sa vždy pýta), nočná údržba, záloha nastavení, upozornenia počas TV, voliteľný AI asistent (Claude, vlastný API kľúč) a záložka Prijímače v dome: sám nájde prijímače v sieti a ukáže tok signálu z paraboly cez multiswitch do izieb, kde je zapnutý prijímač."
+  }
  }
 }

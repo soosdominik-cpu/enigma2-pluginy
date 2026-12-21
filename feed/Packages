@@ -133,3 +133,14 @@ MD5Sum: 1bc43d815fe63435d92bc1b8a84b79b3
 Size: 170786
 Filename: enigma2-plugin-extensions-unifiprotect_2.1.1_all.ipk
 Description: Kamery UniFi Protect na Enigma2 - mriezka kamier, zivy obraz, udalosti a upozornenia pocas TV (Integration API).
+
+Package: enigma2-plugin-extensions-vudoktor
+Version: 1.0
+Depends: enigma2, python3-pillow
+Section: extra
+Architecture: all
+Maintainer: Dominik
+MD5Sum: 260657d19659f6671faaf415c576071c
+Size: 7691402
+Filename: enigma2-plugin-extensions-vudoktor_1.0_all.ipk
+Description: VU+ Doktor - zdravie prijimaca, diagnostika, automaticke opravy a prijimace v dome

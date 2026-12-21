@@ -29,6 +29,8 @@ META["enigma2-plugin-extensions-mojdom"] = ("Môj dom", "ovládanie domu cez Hom
    "ventily, okná, hlásiče) a upozornenia počas TV (dopratá práčka, otvorené okno pri kúrení, poplach).")
 META["enigma2-plugin-extensions-techmagazin"] = ("Tech magazín", "novinky: satelit, smarthome, mobily, technológie",
    "Domáce aj zahraničné novinky zo sveta satelitov, smarthome, mobilov a technológií – zahraničné preložené do slovenčiny. Rubrika „Týka sa ťa“ podľa tvojich zariadení, ranný prehľad a dôležité správy počas TV, QR kód na článok v mobile.")
+META["enigma2-plugin-extensions-vudoktor"] = ("VU+ Doktor", "zdravie prijímača, diagnostika a opravy",
+   "Stará sa o prijímač: skóre zdravia, procesor, pamäť, teplota a flash s grafmi, 12 diagnostických testov (pády Enigma2 a ich príčina, únik pamäte, čas, sieť, tunery, OScam, balíky, EPG, záloha), bezpečné automatické opravy, nočná údržba, voliteľný AI asistent a záložka Prijímače v dome s tokom signálu z paraboly cez multiswitch do izieb.")
 ONLY = {"enigma2-plugin-extensions-mojdom": "Dominik"}
 CHANGES_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "changes.json")
 changes = json.load(open(CHANGES_FILE)) if os.path.isfile(CHANGES_FILE) else {}
