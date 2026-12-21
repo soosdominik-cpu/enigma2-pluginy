@@ -55,14 +55,14 @@ Filename: enigma2-plugin-extensions-homeycontrol_1.0_all.ipk
 Description: Ovladanie zariadeni Homey Pro (Shelly a dalsie) z prijimaca Enigma2 cez lokalne Homey Web API.
 
 Package: enigma2-plugin-extensions-menuanim
-Version: 1.0.1
+Version: 1.0.2
 Depends: enigma2, python3-pillow
 Section: extra
 Architecture: all
 Maintainer: Dominik
-MD5Sum: bf61d61fdc8b8da6a13f0f55a16dea01
-Size: 3095914
-Filename: enigma2-plugin-extensions-menuanim_1.0.1_all.ipk
+MD5Sum: ffb024207d308e86141b03dd8a07f40b
+Size: 4662826
+Filename: enigma2-plugin-extensions-menuanim_1.0.2_all.ipk
 Description: Animacia v menu - VU+ Solo 4K pohana OpenATV v hlavnom menu
 
 Package: enigma2-plugin-extensions-mojdom

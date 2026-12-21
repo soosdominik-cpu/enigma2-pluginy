@@ -44,6 +44,7 @@
  },
  "enigma2-plugin-extensions-menuanim": {
   "1.0": "Prvá verzia: animácia v hlavnom menu vľavo pod obrazom TV – skutočný obrázok VU+ Solo 4K (z prijímača), svetelné impulzy do jadra OpenATV 8.0 a do Enigma2, Python 3, OScam a Pluginy, dole model, verzia a čas behu. Plynulo 20 snímok za sekundu, len v hlavnom menu. V Pluginoch → Animácia v menu sa dá vypnúť a posunúť.",
-  "1.0.1": "Oprava: animácia sa v hlavnom menu OpenATV 8 vôbec neukázala (hlavné menu je v OpenATV 8 iná obrazovka). Teraz sa zobrazí pri každom otvorení hlavného menu. Hľadanie obrázka prijímača je rýchlejšie."
+  "1.0.1": "Oprava: animácia sa v hlavnom menu OpenATV 8 vôbec neukázala (hlavné menu je v OpenATV 8 iná obrazovka). Teraz sa zobrazí pri každom otvorení hlavného menu. Hľadanie obrázka prijímača je rýchlejšie.",
+  "1.0.2": "Pomalšia a stále plynulá animácia: jedna slučka trvá 3,6 s namiesto 2 s (60 snímok). V nastaveniach nová voľba Rýchlosť animácie: veľmi pomalá, pomalá (predvolená), normálna."
  }
 }
