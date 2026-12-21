@@ -31,7 +31,9 @@ META["enigma2-plugin-extensions-techmagazin"] = ("Tech magazín", "novinky: sate
    "Domáce aj zahraničné novinky zo sveta satelitov, smarthome, mobilov a technológií – zahraničné preložené do slovenčiny. Rubrika „Týka sa ťa“ podľa tvojich zariadení, ranný prehľad a dôležité správy počas TV, QR kód na článok v mobile.")
 META["enigma2-plugin-extensions-vudoktor"] = ("VU+ Doktor", "zdravie prijímača, diagnostika a opravy",
    "Stará sa o prijímač: skóre zdravia, procesor, pamäť, teplota a flash s grafmi, 12 diagnostických testov (pády Enigma2 a ich príčina, únik pamäte, čas, sieť, tunery, OScam, balíky, EPG, záloha), bezpečné automatické opravy, nočná údržba, voliteľný AI asistent a záložka Prijímače v dome s tokom signálu z paraboly cez multiswitch do izieb.")
-ONLY = {"enigma2-plugin-extensions-mojdom": "Dominik"}
+META["enigma2-plugin-extensions-menuanim"] = ("Animácia v menu", "VU+ Solo 4K poháňa OpenATV – len pre Dominika",
+   "Aplikácia určená pre používateľa Dominik (skin hd_glass17). V prázdnom mieste vľavo v hlavnom menu animácia: skutočný VU+ Solo 4K posiela svetelné impulzy do jadra OpenATV 8 a z neho do Enigma2, Pythonu, OScamu a pluginov. Dole model, verzia a ako dlho prijímač beží.")
+ONLY = {"enigma2-plugin-extensions-mojdom": "Dominik", "enigma2-plugin-extensions-menuanim": "Dominik"}
 CHANGES_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "changes.json")
 changes = json.load(open(CHANGES_FILE)) if os.path.isfile(CHANGES_FILE) else {}
 blocks, index = [], {}

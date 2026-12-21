@@ -41,5 +41,8 @@
  },
  "enigma2-plugin-extensions-vudoktor": {
   "1.0": "Prvá verzia: Prehľad (skóre zdravia, procesor, pamäť RAM, teplota, flash s grafmi za 3 dni, malé karty Internet, Čas, Tunery, OScam, Záloha, Moje pluginy), Diagnostika s 12 testami a opravami (OK opraví vybranú vec, ZELENÉ opraví všetko bezpečné, vypnutie pluginu či reset EPG sa vždy pýta), nočná údržba, záloha nastavení, upozornenia počas TV, voliteľný AI asistent (Claude, vlastný API kľúč) a záložka Prijímače v dome: sám nájde prijímače v sieti a ukáže tok signálu z paraboly cez multiswitch do izieb, kde je zapnutý prijímač."
+ },
+ "enigma2-plugin-extensions-menuanim": {
+  "1.0": "Prvá verzia: animácia v hlavnom menu vľavo pod obrazom TV – skutočný obrázok VU+ Solo 4K (z prijímača), svetelné impulzy do jadra OpenATV 8.0 a do Enigma2, Python 3, OScam a Pluginy, dole model, verzia a čas behu. Plynulo 20 snímok za sekundu, len v hlavnom menu. V Pluginoch → Animácia v menu sa dá vypnúť a posunúť."
  }
 }
