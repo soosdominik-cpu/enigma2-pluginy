@@ -112,6 +112,17 @@ Size: 4023384
 Filename: enigma2-plugin-extensions-streamquality_1.0.1_all.ipk
 Description: Kvalita streamu - bitrate a hodnotenie kvality programu, panel, rohovy odznak a upozornenie.
 
+Package: enigma2-plugin-extensions-techmagazin
+Version: 1.0
+Depends: enigma2, python3-pillow
+Section: extra
+Architecture: all
+Maintainer: Claude
+MD5Sum: d3154daacc107a40a7c8f65331d2a117
+Size: 1552532
+Filename: enigma2-plugin-extensions-techmagazin_1.0_all.ipk
+Description: Tech magazin - novinky zo sveta satelitov, smarthome, mobilov a technologii, prelozene do slovenciny
+
 Package: enigma2-plugin-extensions-unifiprotect
 Version: 2.1.1
 Depends: enigma2

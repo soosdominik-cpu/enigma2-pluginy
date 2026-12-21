@@ -93,6 +93,15 @@
   "version": "1.0.1",
   "changes": {}
  },
+ "enigma2-plugin-extensions-techmagazin": {
+  "name": "Tech magazín",
+  "short": "novinky: satelit, smarthome, mobily, technológie",
+  "about": "Domáce aj zahraničné novinky zo sveta satelitov, smarthome, mobilov a technológií – zahraničné preložené do slovenčiny. Rubrika „Týka sa ťa“ podľa tvojich zariadení, ranný prehľad a dôležité správy počas TV, QR kód na článok v mobile.",
+  "version": "1.0",
+  "changes": {
+   "1.0": "Prvá verzia: 14 domácich a zahraničných webov (satelit, smarthome, mobily, technológie), automatický preklad do slovenčiny priamo na prijímači, „Týka sa ťa“ podľa tvojich zariadení, celý preklad článku, QR kód do mobilu, uložené články, ranný prehľad a dôležité správy počas TV. V hlavnom menu sa dá zapnúť v nastaveniach."
+  }
+ },
  "enigma2-plugin-extensions-unifiprotect": {
   "name": "UniFi Protect",
   "short": "kamery a udalosti UniFi Protect",
