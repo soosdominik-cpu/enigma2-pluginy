@@ -33,6 +33,8 @@ META["enigma2-plugin-extensions-vudoktor"] = ("VU+ Doktor", "zdravie prijímača
    "Stará sa o prijímač: skóre zdravia, procesor, pamäť, teplota a flash s grafmi, 12 diagnostických testov (pády Enigma2 a ich príčina, únik pamäte, čas, sieť, tunery, OScam, balíky, EPG, záloha), bezpečné automatické opravy, nočná údržba, voliteľný AI asistent a záložka Prijímače v dome s tokom signálu z paraboly cez multiswitch do izieb.")
 META["enigma2-plugin-extensions-menuanim"] = ("Animácia v menu", "VU+ Solo 4K poháňa OpenATV – len pre Dominika",
    "Aplikácia určená pre používateľa Dominik (skin hd_glass17). V prázdnom mieste vľavo v menu (hlavné aj podmenu) animácia: skutočný VU+ Solo 4K posiela svetelné impulzy do jadra OpenATV 8 a z neho do Enigma2, Pythonu, OScamu a pluginov. Dole model, verzia a ako dlho prijímač beží.")
+META["enigma2-plugin-extensions-kinoepg"] = ("KinoEPG", "moderný TV program s plagátmi",
+   "Prehľadný TV program namiesto pôvodného EPG (dá sa vrátiť v nastaveniach): mriežka staníc s tvojimi piconami, veľký detail vybranej relácie, galéria Dnes večer s plagátmi a filtrami Filmy / Seriály / Šport / Dokumenty / Deti. OK prepne na bežiacu reláciu alebo ponúkne pripomenutie či nahrávanie, červené nahráva. Plagáty z vlastného priečinka, PosterX alebo TMDB (kľúč z FilmDB), hodnotenie vždy so zdrojom. Funguje aj bez internetu a bez disku.")
 ONLY = {"enigma2-plugin-extensions-mojdom": "Dominik", "enigma2-plugin-extensions-menuanim": "Dominik"}
 CHANGES_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "changes.json")
 changes = json.load(open(CHANGES_FILE)) if os.path.isfile(CHANGES_FILE) else {}
