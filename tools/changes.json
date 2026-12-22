@@ -66,6 +66,7 @@
   "1.0": "Nový plugin Rádiá: slovenské, české rádiá a nemecké šlágre, logá, skladba, obľúbené, hľadanie, celá obrazovka, hranie na pozadí, časovač vypnutia a budík.",
   "1.1": "Nová záložka Vianoce: najprv nemecké a rakúske vianočné šlágre, potom slovenské a české koledy, nakoniec medzinárodné vianočné hity.",
   "1.2": "Rýchlejšia odozva na ovládač: stránka staníc sa kreslí raz, pri pohybe sa dokreslí len výber; pri rýchlom stláčaní sa kreslí iba posledný stav. Viac pamäte pre dlaždice a logá (100 MB), logá ďalšej stránky sa sťahujú dopredu.",
-  "1.3": "Obal práve hranej skladby nad ekvalizérom (iTunes/Deezer), logo stanice hore. Po EXIT hrá rádio ďalej a vpravo dole ostáva mini widget so stanicou a skladbou; dlhé STOP rádio zastaví. Pri prepnutí TV kanála sa satelit opýta, či rádio zastaviť. Experimentálny test rádia popri TV v nastaveniach."
+  "1.3": "Obal práve hranej skladby nad ekvalizérom (iTunes/Deezer), logo stanice hore. Po EXIT hrá rádio ďalej a vpravo dole ostáva mini widget so stanicou a skladbou; dlhé STOP rádio zastaví. Pri prepnutí TV kanála sa satelit opýta, či rádio zastaviť. Experimentálny test rádia popri TV v nastaveniach.",
+  "1.3.1": "Oprava: prepínanie TV kanálov počas rádia znova funguje. Pri prepnutí kanála sa rádio zastaví, vráti sa zvuk TV a vpravo dole sa na chvíľu ukáže „Rádio zastavené“."
  }
 }
