@@ -39,6 +39,8 @@ META["enigma2-plugin-extensions-radia"] = ("Rádiá", "slovenské, české rádi
    "Internetové rádiá v modernom vzhľade: kompletný zoznam slovenských a českých staníc a nemecké šlágre (zdroj radio-browser.info, aktualizuje sa sám). Logá staníc, práve hraná skladba a história, obľúbené s vlastným poradím a rýchlou voľbou číslom, hľadanie, celá obrazovka s vizualizérom (video pri staniciach, ktoré ho vysielajú), hranie na pozadí s lištou počas TV, časovač vypnutia a budík s rádiom. Nastavenia cez MENU.")
 META["enigma2-bootlogo-dominik"] = ("Bootlogo", "Je určená pre Dominik Soós",
    "Je určená pre Dominik Soós.")
+META["enigma2-bootlogo-ultimo"] = ("Bootlogo Ultimo 4K", "Obec Chmeľnica – pre VU+ Ultimo 4K",
+   "Obrázok Obec Chmeľnica s VU+ Ultimo 4K a OpenATV pri zapnutí satelitu, reboote a reštarte GUI. Pôvodné obrázky sa zálohujú a po odinštalovaní sa vrátia.")
 ONLY = {"enigma2-bootlogo-dominik": "Dominik Soós", "enigma2-plugin-extensions-mojdom": "Dominik", "enigma2-plugin-extensions-menuanim": "Dominik"}
 CHANGES_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "changes.json")
 changes = json.load(open(CHANGES_FILE)) if os.path.isfile(CHANGES_FILE) else {}

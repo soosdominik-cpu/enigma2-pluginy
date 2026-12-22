@@ -10,6 +10,15 @@
   },
   "only": "Dominik Soós"
  },
+ "enigma2-bootlogo-ultimo": {
+  "name": "Bootlogo Ultimo 4K",
+  "short": "Obec Chmeľnica – pre VU+ Ultimo 4K",
+  "about": "Obrázok Obec Chmeľnica s VU+ Ultimo 4K a OpenATV pri zapnutí satelitu, reboote a reštarte GUI. Pôvodné obrázky sa zálohujú a po odinštalovaní sa vrátia.",
+  "version": "1.0",
+  "changes": {
+   "1.0": "Prvé vydanie."
+  }
+ },
  "enigma2-hdg17-menuicons-dominik": {
   "name": "Ikony menu hd_glass17",
   "short": "ikony pre celé menu, bez otáznikov",

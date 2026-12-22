@@ -9,6 +9,17 @@ Size: 320880
 Filename: enigma2-bootlogo-dominik_1.1_all.ipk
 Description: Bootlogo - je urcena pre Dominik Soos.
 
+Package: enigma2-bootlogo-ultimo
+Version: 1.0
+Depends: enigma2
+Section: extra
+Architecture: all
+Maintainer: Dominik
+MD5Sum: 82a08a7d9ed94dd73d4407c7149810a6
+Size: 305562
+Filename: enigma2-bootlogo-ultimo_1.0_all.ipk
+Description: Bootlogo Obec Chmelnica pre VU+ Ultimo 4K.
+
 Package: enigma2-hdg17-menuicons-dominik
 Version: 2.0
 Depends: enigma2, python3-core
