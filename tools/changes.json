@@ -61,5 +61,8 @@
   "1.0.2": "Modré tlačidlo hľadá vybraný film v Stream Cinema (cez BoxTV) – v mriežke, galérii aj v podrobnostiach. Prepínanie mriežka / galéria je teraz na tlačidle TEXT. Bez BoxTV ostáva modré prepínať zobrazenie.",
   "1.0.3": "Oprava: modré tlačidlo teraz naozaj spustí vyhľadávanie v BoxTV (Stream Cinema) s názvom vybranej relácie.",
   "1.0.4": "Rýchlejšia odozva na ovládač: kurzor sa pohne hneď, veľký detail filmu sa dokreslí po krátkej pauze, detail už videného filmu sa ukáže okamžite."
+ },
+ "enigma2-plugin-extensions-radia": {
+  "1.0": "Nový plugin Rádiá: slovenské, české rádiá a nemecké šlágre, logá, skladba, obľúbené, hľadanie, celá obrazovka, hranie na pozadí, časovač vypnutia a budík."
  }
 }
