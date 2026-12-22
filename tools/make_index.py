@@ -37,9 +37,9 @@ META["enigma2-plugin-extensions-kinoepg"] = ("KinoEPG", "moderný TV program s p
    "Prehľadný TV program namiesto pôvodného EPG (dá sa vrátiť v nastaveniach): mriežka staníc s tvojimi piconami, veľký detail vybranej relácie, galéria Dnes večer s plagátmi a filtrami Filmy / Seriály / Šport / Dokumenty / Deti. OK prepne na bežiacu reláciu alebo ponúkne pripomenutie či nahrávanie, červené nahráva. Plagáty z vlastného priečinka, PosterX alebo TMDB (kľúč z FilmDB), hodnotenie vždy so zdrojom. Funguje aj bez internetu a bez disku.")
 META["enigma2-plugin-extensions-radia"] = ("Rádiá", "slovenské, české rádiá a nemecké šlágre",
    "Internetové rádiá v modernom vzhľade: kompletný zoznam slovenských a českých staníc a nemecké šlágre (zdroj radio-browser.info, aktualizuje sa sám). Logá staníc, práve hraná skladba a história, obľúbené s vlastným poradím a rýchlou voľbou číslom, hľadanie, celá obrazovka s vizualizérom (video pri staniciach, ktoré ho vysielajú), hranie na pozadí s lištou počas TV, časovač vypnutia a budík s rádiom. Nastavenia cez MENU.")
-META["enigma2-bootlogo-dominik"] = ("Bootlogo Chmeľnica", "obrázok pri zapnutí a reštarte – len pre Dominika",
-   "Obrázok Obec Chmeľnica s VU+ Solo 4K pri zapnutí satelitu, reboote, reštarte GUI aj pri vypínaní. Pôvodné obrázky sa zálohujú a po odinštalovaní sa vrátia.")
-ONLY = {"enigma2-bootlogo-dominik": "Dominik", "enigma2-plugin-extensions-mojdom": "Dominik", "enigma2-plugin-extensions-menuanim": "Dominik"}
+META["enigma2-bootlogo-dominik"] = ("Bootlogo", "Je určená pre Dominik Soós",
+   "Je určená pre Dominik Soós.")
+ONLY = {"enigma2-bootlogo-dominik": "Dominik Soós", "enigma2-plugin-extensions-mojdom": "Dominik", "enigma2-plugin-extensions-menuanim": "Dominik"}
 CHANGES_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "changes.json")
 changes = json.load(open(CHANGES_FILE)) if os.path.isfile(CHANGES_FILE) else {}
 blocks, index = [], {}

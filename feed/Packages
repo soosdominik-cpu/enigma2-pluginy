@@ -1,13 +1,13 @@
 Package: enigma2-bootlogo-dominik
-Version: 1.0
+Version: 1.1
 Depends: enigma2
 Section: extra
 Architecture: all
 Maintainer: Dominik
-MD5Sum: fbf030837495ae7a7df83a82cb3ee3fb
-Size: 353342
-Filename: enigma2-bootlogo-dominik_1.0_all.ipk
-Description: Bootlogo Obec Chmelnica - pri zapnuti, reboote a restarte GUI.
+MD5Sum: e593c072f434d1007030ddd0ce794ead
+Size: 320880
+Filename: enigma2-bootlogo-dominik_1.1_all.ipk
+Description: Bootlogo - je urcena pre Dominik Soos.
 
 Package: enigma2-hdg17-menuicons-dominik
 Version: 2.0

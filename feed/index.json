@@ -1,13 +1,14 @@
 {
  "enigma2-bootlogo-dominik": {
-  "name": "Bootlogo Chmeľnica",
-  "short": "obrázok pri zapnutí a reštarte – len pre Dominika",
-  "about": "Obrázok Obec Chmeľnica s VU+ Solo 4K pri zapnutí satelitu, reboote, reštarte GUI aj pri vypínaní. Pôvodné obrázky sa zálohujú a po odinštalovaní sa vrátia.",
-  "version": "1.0",
+  "name": "Bootlogo",
+  "short": "Je určená pre Dominik Soós",
+  "about": "Je určená pre Dominik Soós.",
+  "version": "1.1",
   "changes": {
-   "1.0": "Prvé vydanie."
+   "1.0": "Prvé vydanie.",
+   "1.1": "Nový obrázok."
   },
-  "only": "Dominik"
+  "only": "Dominik Soós"
  },
  "enigma2-hdg17-menuicons-dominik": {
   "name": "Ikony menu hd_glass17",
