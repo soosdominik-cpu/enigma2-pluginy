@@ -63,6 +63,7 @@
   "1.0.4": "Rýchlejšia odozva na ovládač: kurzor sa pohne hneď, veľký detail filmu sa dokreslí po krátkej pauze, detail už videného filmu sa ukáže okamžite."
  },
  "enigma2-plugin-extensions-radia": {
-  "1.0": "Nový plugin Rádiá: slovenské, české rádiá a nemecké šlágre, logá, skladba, obľúbené, hľadanie, celá obrazovka, hranie na pozadí, časovač vypnutia a budík."
+  "1.0": "Nový plugin Rádiá: slovenské, české rádiá a nemecké šlágre, logá, skladba, obľúbené, hľadanie, celá obrazovka, hranie na pozadí, časovač vypnutia a budík.",
+  "1.1": "Nová záložka Vianoce: najprv nemecké a rakúske vianočné šlágre, potom slovenské a české koledy, nakoniec medzinárodné vianočné hity."
  }
 }

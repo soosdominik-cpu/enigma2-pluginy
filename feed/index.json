@@ -123,9 +123,10 @@
   "name": "Rádiá",
   "short": "slovenské, české rádiá a nemecké šlágre",
   "about": "Internetové rádiá v modernom vzhľade: kompletný zoznam slovenských a českých staníc a nemecké šlágre (zdroj radio-browser.info, aktualizuje sa sám). Logá staníc, práve hraná skladba a história, obľúbené s vlastným poradím a rýchlou voľbou číslom, hľadanie, celá obrazovka s vizualizérom (video pri staniciach, ktoré ho vysielajú), hranie na pozadí s lištou počas TV, časovač vypnutia a budík s rádiom. Nastavenia cez MENU.",
-  "version": "1.0",
+  "version": "1.1",
   "changes": {
-   "1.0": "Nový plugin Rádiá: slovenské, české rádiá a nemecké šlágre, logá, skladba, obľúbené, hľadanie, celá obrazovka, hranie na pozadí, časovač vypnutia a budík."
+   "1.0": "Nový plugin Rádiá: slovenské, české rádiá a nemecké šlágre, logá, skladba, obľúbené, hľadanie, celá obrazovka, hranie na pozadí, časovač vypnutia a budík.",
+   "1.1": "Nová záložka Vianoce: najprv nemecké a rakúske vianočné šlágre, potom slovenské a české koledy, nakoniec medzinárodné vianočné hity."
   }
  },
  "enigma2-plugin-extensions-streamquality": {
