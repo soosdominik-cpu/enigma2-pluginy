@@ -42,9 +42,10 @@
   "name": "KinoEPG",
   "short": "moderný TV program s plagátmi",
   "about": "Prehľadný TV program namiesto pôvodného EPG (dá sa vrátiť v nastaveniach): mriežka staníc s tvojimi piconami, veľký detail vybranej relácie, galéria Dnes večer s plagátmi a filtrami Filmy / Seriály / Šport / Dokumenty / Deti. OK prepne na bežiacu reláciu alebo ponúkne pripomenutie či nahrávanie, červené nahráva. Plagáty z vlastného priečinka, PosterX alebo TMDB (kľúč z FilmDB), hodnotenie vždy so zdrojom. Funguje aj bez internetu a bez disku.",
-  "version": "1.0",
+  "version": "1.0.1",
   "changes": {
-   "1.0": "Nový plugin. Tlačidlo EPG otvorí KinoEPG: mriežka programu, galéria Dnes večer s plagátmi, podrobnosti cez INFO, pripomenutie a nahrávanie. Nastavenia cez MENU."
+   "1.0": "Nový plugin. Tlačidlo EPG otvorí KinoEPG: mriežka programu, galéria Dnes večer s plagátmi, podrobnosti cez INFO, pripomenutie a nahrávanie. Nastavenia cez MENU.",
+   "1.0.1": "Hľadať v Stream Cinema: tlačidlo TEXT (v mriežke, galérii aj v podrobnostiach) alebo položka v ponuke OK otvorí Stream-Cinema vyhľadávanie z BoxTV a rovno vyhľadá názov relácie. Bez BoxTV sa položka nezobrazí."
   }
  },
  "enigma2-plugin-extensions-menuanim": {

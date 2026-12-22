@@ -56,6 +56,7 @@
   "2.0": "Ikony do všetkých podmenu: Nastavenia, Systém, Informácie, Vyhľadávanie, Vypnutie… (asi 140 položiek OpenATV, 41 druhov ikon v rovnakom lesklom štýle). Položkám z pluginov sa po štarte prijímača doplní ikona podľa názvu (vyhľadávanie = lupa, nastavenia = koliesko, inak skladačka). Namiesto otáznika teda všade ikona. Existujúce ikony skinu sa nemenia."
  },
  "enigma2-plugin-extensions-kinoepg": {
-  "1.0": "Nový plugin. Tlačidlo EPG otvorí KinoEPG: mriežka programu, galéria Dnes večer s plagátmi, podrobnosti cez INFO, pripomenutie a nahrávanie. Nastavenia cez MENU."
+  "1.0": "Nový plugin. Tlačidlo EPG otvorí KinoEPG: mriežka programu, galéria Dnes večer s plagátmi, podrobnosti cez INFO, pripomenutie a nahrávanie. Nastavenia cez MENU.",
+  "1.0.1": "Hľadať v Stream Cinema: tlačidlo TEXT (v mriežke, galérii aj v podrobnostiach) alebo položka v ponuke OK otvorí Stream-Cinema vyhľadávanie z BoxTV a rovno vyhľadá názov relácie. Bez BoxTV sa položka nezobrazí."
  }
 }
