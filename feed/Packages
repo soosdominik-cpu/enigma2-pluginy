@@ -55,14 +55,14 @@ Filename: enigma2-plugin-extensions-homeycontrol_1.0_all.ipk
 Description: Ovladanie zariadeni Homey Pro (Shelly a dalsie) z prijimaca Enigma2 cez lokalne Homey Web API.
 
 Package: enigma2-plugin-extensions-kinoepg
-Version: 1.0.1
+Version: 1.0.2
 Depends: enigma2, python3-pillow
 Section: extra
 Architecture: all
 Maintainer: Dominik
-MD5Sum: 71bc2bd9c9a0ef5dbeb290dd836e3d21
-Size: 156952
-Filename: enigma2-plugin-extensions-kinoepg_1.0.1_all.ipk
+MD5Sum: d1eb3b06590ed651521e7156a13a0423
+Size: 157116
+Filename: enigma2-plugin-extensions-kinoepg_1.0.2_all.ipk
 Description: KinoEPG - moderny TV program s plagatmi, Dnes vecer, pripomenutie a nahravanie
 
 Package: enigma2-plugin-extensions-menuanim

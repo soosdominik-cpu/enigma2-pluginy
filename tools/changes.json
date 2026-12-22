@@ -57,6 +57,7 @@
  },
  "enigma2-plugin-extensions-kinoepg": {
   "1.0": "Nový plugin. Tlačidlo EPG otvorí KinoEPG: mriežka programu, galéria Dnes večer s plagátmi, podrobnosti cez INFO, pripomenutie a nahrávanie. Nastavenia cez MENU.",
-  "1.0.1": "Hľadať v Stream Cinema: tlačidlo TEXT (v mriežke, galérii aj v podrobnostiach) alebo položka v ponuke OK otvorí Stream-Cinema vyhľadávanie z BoxTV a rovno vyhľadá názov relácie. Bez BoxTV sa položka nezobrazí."
+  "1.0.1": "Hľadať v Stream Cinema: tlačidlo TEXT (v mriežke, galérii aj v podrobnostiach) alebo položka v ponuke OK otvorí Stream-Cinema vyhľadávanie z BoxTV a rovno vyhľadá názov relácie. Bez BoxTV sa položka nezobrazí.",
+  "1.0.2": "Modré tlačidlo hľadá vybraný film v Stream Cinema (cez BoxTV) – v mriežke, galérii aj v podrobnostiach. Prepínanie mriežka / galéria je teraz na tlačidle TEXT. Bez BoxTV ostáva modré prepínať zobrazenie."
  }
 }
