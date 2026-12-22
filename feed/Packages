@@ -1,3 +1,14 @@
+Package: enigma2-bootlogo-dominik
+Version: 1.0
+Depends: enigma2
+Section: extra
+Architecture: all
+Maintainer: Dominik
+MD5Sum: fbf030837495ae7a7df83a82cb3ee3fb
+Size: 353342
+Filename: enigma2-bootlogo-dominik_1.0_all.ipk
+Description: Bootlogo Obec Chmelnica - pri zapnuti, reboote a restarte GUI.
+
 Package: enigma2-hdg17-menuicons-dominik
 Version: 2.0
 Depends: enigma2, python3-core
