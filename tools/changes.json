@@ -73,7 +73,8 @@
   "1.4.2": "Mini widget sa po EXIT spoľahlivo ukáže vpravo dole (aj na čiernej obrazovke a nad menu) a ostáva, kým rádio hrá. Hranie rádia pri prepnutí kanála je predvolene vypnuté – pri prepnutí ide normálne zvuk TV.",
   "1.4.3": "Mini widget sa kreslí na plnom pozadí (bez priehľadnosti), aby ho satelit zobrazil vždy; do záznamu sa zapisuje, či sa widget ukázal.",
   "1.5": "Po EXIT sa namiesto čiernej obrazovky zobrazí obrázok Rádio Chmeľnica a rádio hrá ďalej. EXIT alebo prepnutie kanála rádio vypne a vráti TV, OK otvorí zoznam staníc.",
-  "1.5.1": "Oprava: obrázok po EXIT sa teraz naozaj zobrazí."
+  "1.5.1": "Oprava: obrázok po EXIT sa teraz naozaj zobrazí.",
+  "1.5.2": "Plagáty a názvy skladieb aj pri Rádiu Expres, Europe 2, Melody, Rocku a ich tematických staniciach (berú sa zo zoznamu skladieb rádia)."
  },
  "enigma2-bootlogo-dominik": {
   "1.0": "Prvé vydanie."

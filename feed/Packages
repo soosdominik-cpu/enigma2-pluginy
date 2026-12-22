@@ -135,14 +135,14 @@ Filename: enigma2-plugin-extensions-pocasie_1.0.10_all.ipk
 Description: Pocasie - animovana krajina, karta v infobare, predpoved SHMU ALADIN + Open-Meteo, vystrahy SHMU, Netatmo, radar, ovzdusie a upozornenia.
 
 Package: enigma2-plugin-extensions-radia
-Version: 1.5.1
+Version: 1.5.2
 Depends: enigma2, python3-pillow
 Section: extra
 Architecture: all
 Maintainer: Dominik
-MD5Sum: 1e6ff7de1da26bb1881643670cb201d0
-Size: 765802
-Filename: enigma2-plugin-extensions-radia_1.5.1_all.ipk
+MD5Sum: a96243bf560647b4911117e75641cf51
+Size: 766714
+Filename: enigma2-plugin-extensions-radia_1.5.2_all.ipk
 Description: Radia - slovenske, ceske radia a nemecke slagre, logo, skladba, budik a casovac
 
 Package: enigma2-plugin-extensions-streamquality
