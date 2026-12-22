@@ -28,6 +28,15 @@
    "2.0": "Ikony do všetkých podmenu: Nastavenia, Systém, Informácie, Vyhľadávanie, Vypnutie… (asi 140 položiek OpenATV, 41 druhov ikon v rovnakom lesklom štýle). Položkám z pluginov sa po štarte prijímača doplní ikona podľa názvu (vyhľadávanie = lupa, nastavenia = koliesko, inak skladačka). Namiesto otáznika teda všade ikona. Existujúce ikony skinu sa nemenia."
   }
  },
+ "enigma2-plugin-extensions-betlehem": {
+  "name": "Betlehem",
+  "short": "pohyblivý vianočný obraz na celú obrazovku",
+  "about": "Vianočný betlehem na celú obrazovku ako pohyblivý obraz: kamera pomaly prechádza scénou, hviezda žiari, hviezdy trblietajú, oheň sa mihoce a lampáš bliká. Hrá dookola, EXIT vráti TV. Spustenie z hlavného menu alebo z pluginov.",
+  "version": "1.0",
+  "changes": {
+   "1.0": "Prvé vydanie."
+  }
+ },
  "enigma2-plugin-extensions-farskeoznamy": {
   "name": "Farské oznamy",
   "short": "oznamy farnosti Chmeľnica",

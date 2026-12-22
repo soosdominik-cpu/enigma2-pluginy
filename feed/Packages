@@ -31,6 +31,17 @@ Size: 2513734
 Filename: enigma2-hdg17-menuicons_2.0_all.ipk
 Description: Ikony menu pre skin hd_glass17 - hlavne menu aj vsetky podmenu, aj polozky z pluginov (namiesto otaznika).
 
+Package: enigma2-plugin-extensions-betlehem
+Version: 1.0
+Depends: enigma2, python3-core
+Section: extra
+Architecture: all
+Maintainer: Dominik
+MD5Sum: 920c14c5cf705aead303c453010ed733
+Size: 16207572
+Filename: enigma2-plugin-extensions-betlehem_1.0_all.ipk
+Description: Betlehem - pohyblivy vianocny obraz na celu obrazovku.
+
 Package: enigma2-plugin-extensions-farskeoznamy
 Version: 1.1
 Depends: enigma2
