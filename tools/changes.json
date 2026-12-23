@@ -87,6 +87,7 @@
   "1.0": "Prvé vydanie."
  },
  "enigma2-plugin-extensions-widgety": {
-  "1.0": "Prvé vydanie: vianočný LED stromček."
+  "1.0": "Prvé vydanie: vianočný LED stromček.",
+  "1.1": "Zložka Vianočné stromčeky: 20 animovaných priesvitných stromčekov so živými náhľadmi v nastaveniach."
  }
 }
