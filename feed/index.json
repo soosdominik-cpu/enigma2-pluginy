@@ -206,5 +206,14 @@
    "1.0.1": "Oprava: v záložke Prijímače v dome netiekol signál z multiswitchu do izieb so zapnutým prijímačom (najmä po opätovnom otvorení záložky). Teraz signál tečie do každej izby, kde prijímač beží.",
    "1.0.2": "Prijímače v dome: router (napr. 192.168.1.1) sa už nepriradí do izby ako prijímač. Heslom chránené zariadenie sa berie ako prijímač len vtedy, keď je to Enigma2 (OpenWebif), alebo keď jeho IP adresu zadáš ručne v nastaveniach."
   }
+ },
+ "enigma2-plugin-extensions-widgety": {
+  "name": "Widgety",
+  "short": "živé doplnky nad TV obrazom",
+  "about": "Malé živé widgety nad TV obrazom, ktoré ostanú aj po prepnutí kanála a skryjú sa v menu. Prvý: vianočný LED stromček s dúhovými svetielkami – 7 veľkostí, ľubovoľný roh a odstup, pomalý posun proti vypáleniu OLED. Nastavenia: Pluginy → Widgety.",
+  "version": "1.0",
+  "changes": {
+   "1.0": "Prvé vydanie: vianočný LED stromček."
+  }
  }
 }
