@@ -211,10 +211,11 @@
   "name": "Widgety",
   "short": "živé doplnky nad TV obrazom",
   "about": "Malé živé widgety nad TV obrazom, ktoré ostanú aj po prepnutí kanála a skryjú sa v menu. Zložka Vianočné stromčeky: 20 animovaných priesvitných stromčekov so živými náhľadmi, 7 veľkostí, ľubovoľný roh a odstup, pomalý posun proti vypáleniu OLED. Nastavenia: Pluginy → Widgety.",
-  "version": "1.1",
+  "version": "1.2",
   "changes": {
    "1.0": "Prvé vydanie: vianočný LED stromček.",
-   "1.1": "Zložka Vianočné stromčeky: 20 animovaných priesvitných stromčekov so živými náhľadmi v nastaveniach."
+   "1.1": "Zložka Vianočné stromčeky: 20 animovaných priesvitných stromčekov so živými náhľadmi v nastaveniach.",
+   "1.2": "Voľba vzhľadu stromčeka: priesvitný alebo klasický (plný). Nová ikona pluginu."
   }
  }
 }
