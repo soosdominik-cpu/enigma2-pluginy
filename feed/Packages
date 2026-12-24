@@ -212,12 +212,12 @@ Filename: enigma2-plugin-extensions-vudoktor_1.0.2_all.ipk
 Description: VU+ Doktor - zdravie prijimaca, diagnostika, automaticke opravy a prijimace v dome
 
 Package: enigma2-plugin-extensions-widgety
-Version: 1.5.1
+Version: 1.5.2
 Depends: enigma2, python3-core, python3-pillow
 Section: extra
 Architecture: all
 Maintainer: Dominik
-MD5Sum: 03573cec8b21a5e90054c4b4ddff9bdb
-Size: 11686908
-Filename: enigma2-plugin-extensions-widgety_1.5.1_all.ipk
+MD5Sum: 911aeb6a3b4ce9b7de9a02bbf62dd23c
+Size: 11686992
+Filename: enigma2-plugin-extensions-widgety_1.5.2_all.ipk
 Description: Widgety - zive doplnky nad TV obrazom (stromceky, Teraz a potom, Meniny, Odpocitavanie).

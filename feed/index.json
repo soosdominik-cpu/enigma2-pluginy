@@ -211,7 +211,7 @@
   "name": "Widgety",
   "short": "živé doplnky nad TV obrazom",
   "about": "Malé živé widgety nad TV obrazom, ktoré ostanú aj po prepnutí kanála a skryjú sa v menu. Zložky: Vianočné stromčeky (20 animovaných stromčekov so živými náhľadmi) Teraz a potom (čo práve beží s ukazovateľom priebehu, čo ide ďalej a hodiny) Meniny (kto má dnes a zajtra meniny podľa slovenského kalendára, dva vzhľady) a Odpočítavanie (až 5 vlastných udalostí, napríklad Silvester, narodeniny či dovolenka). Veľkosti, rohy, odstup, priesvitnosť a pomalý posun proti vypáleniu OLED. Nastavenia: Pluginy → Widgety.",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "changes": {
    "1.0": "Prvé vydanie: vianočný LED stromček.",
    "1.1": "Zložka Vianočné stromčeky: 20 animovaných priesvitných stromčekov so živými náhľadmi v nastaveniach.",
@@ -219,7 +219,8 @@
    "1.3": "Nový widget Teraz a potom: aktuálny program s ukazovateľom priebehu, nasledujúci program a hodiny v úzkom pruhu vpravo hore.",
    "1.4": "Nový widget Meniny: dnešné a zajtrajšie meniny podľa slovenského kalendára, vzhľad úzky pruh alebo kalendárny lístok.",
    "1.5": "Nový widget Odpočítavanie: až 5 vlastných udalostí s názvom, dátumom a ikonou, opakovanie každý rok, najbližšia udalosť alebo striedanie.",
-   "1.5.1": "Menšie veľkosti: widgety od 50 %, stromčeky aj v dvoch drobných veľkostiach (35 × 50 a 49 × 70)."
+   "1.5.1": "Menšie veľkosti: widgety od 50 %, stromčeky aj v dvoch drobných veľkostiach (35 × 50 a 49 × 70).",
+   "1.5.2": "Meniny a Odpočítavanie sa skryjú, keď sa zobrazí infobar (dá sa vypnúť v nastaveniach)."
   }
  }
 }
