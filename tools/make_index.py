@@ -45,7 +45,9 @@ META["enigma2-plugin-extensions-betlehem"] = ("Betlehem", "pohyblivý vianočný
    "Vianočný betlehem na celú obrazovku ako pohyblivý obraz: kamera pomaly prechádza scénou, hviezda žiari, hviezdy trblietajú, oheň sa mihoce a lampáš bliká. Hrá dookola, EXIT vráti TV. Spustenie z hlavného menu alebo z pluginov.")
 META["enigma2-plugin-extensions-widgety"] = ("Widgety", "živé doplnky nad TV obrazom",
    "Malé živé widgety nad TV obrazom, ktoré ostanú aj po prepnutí kanála a skryjú sa v menu. Zložky: Vianočné stromčeky (20 animovaných stromčekov so živými náhľadmi) Teraz a potom (čo práve beží s ukazovateľom priebehu, čo ide ďalej a hodiny) Meniny (kto má dnes a zajtra meniny podľa slovenského kalendára, dva vzhľady) a Odpočítavanie (až 5 vlastných udalostí, napríklad Silvester, narodeniny či dovolenka). Veľkosti, rohy, odstup, priesvitnosť a pomalý posun proti vypáleniu OLED. Nastavenia: Pluginy → Widgety.")
-ONLY = {"enigma2-bootlogo-dominik": "Dominik Soós", "enigma2-plugin-extensions-mojdom": "Dominik", "enigma2-plugin-extensions-menuanim": "Dominik"}
+META["enigma2-plugin-extensions-mojezdravie"] = ("Moje zdravie", "údaje z hodiniek so svietiacou postavou",
+   "Hmotnosť, telesný tuk, BMI, tep, kroky a spánok z hodiniek (Samsung Health cez Health Connect a aplikáciu Life Dashboard Companion) so svietiacou animovanou postavou a týždennými grafmi. Spárovanie QR kódom na TV, údaje iba v domácej sieti a v satelite.")
+ONLY = {"enigma2-plugin-extensions-mojezdravie": "Dominik Soós", "enigma2-bootlogo-dominik": "Dominik Soós", "enigma2-plugin-extensions-mojdom": "Dominik", "enigma2-plugin-extensions-menuanim": "Dominik"}
 CHANGES_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "changes.json")
 changes = json.load(open(CHANGES_FILE)) if os.path.isfile(CHANGES_FILE) else {}
 blocks, index = [], {}

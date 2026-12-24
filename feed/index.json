@@ -112,6 +112,16 @@
   },
   "only": "Dominik"
  },
+ "enigma2-plugin-extensions-mojezdravie": {
+  "name": "Moje zdravie",
+  "short": "údaje z hodiniek so svietiacou postavou",
+  "about": "Hmotnosť, telesný tuk, BMI, tep, kroky a spánok z hodiniek (Samsung Health cez Health Connect a aplikáciu Life Dashboard Companion) so svietiacou animovanou postavou a týždennými grafmi. Spárovanie QR kódom na TV, údaje iba v domácej sieti a v satelite.",
+  "version": "1.0",
+  "changes": {
+   "1.0": "Prvé vydanie."
+  },
+  "only": "Dominik Soós"
+ },
  "enigma2-plugin-extensions-obecchmelnica": {
   "name": "Obec Chmeľnica",
   "short": "vývoz odpadu, úradná tabuľa, aktuality",

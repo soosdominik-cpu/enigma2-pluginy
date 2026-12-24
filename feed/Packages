@@ -121,6 +121,17 @@ Size: 15112084
 Filename: enigma2-plugin-extensions-mojdom_1.4_all.ipk
 Description: Moj dom - ovladanie domu cez Homey (len pre pouzivatela Dominik)
 
+Package: enigma2-plugin-extensions-mojezdravie
+Version: 1.0
+Depends: enigma2, python3-pillow
+Section: extra
+Architecture: all
+Maintainer: Dominik
+MD5Sum: fc86a2c18d36576db4a65d96e8c410ba
+Size: 13769756
+Filename: enigma2-plugin-extensions-mojezdravie_1.0_all.ipk
+Description: Moje zdravie - udaje z hodiniek (Samsung Health cez Health Connect) so svietiacou postavou.
+
 Package: enigma2-plugin-extensions-obecchmelnica
 Version: 1.2
 Depends: enigma2
