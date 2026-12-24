@@ -99,6 +99,7 @@
   "1.6": "Nová zložka Ochrana OLED: kedy zobrazovať textové widgety (stále / 15 s po prepnutí / 30 s každých 5 min), jas textu (100/80/60 %), veľký rozsah posunu."
  },
  "enigma2-plugin-extensions-mojezdravie": {
-  "1.0": "Prvé vydanie."
+  "1.0": "Prvé vydanie.",
+  "1.1": "Pribudol krvný tlak, kyslík v krvi a posledný tréning. Po spárovaní sa už neukazujú ukážkové údaje."
  }
 }
