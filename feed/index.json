@@ -210,12 +210,13 @@
  "enigma2-plugin-extensions-widgety": {
   "name": "Widgety",
   "short": "živé doplnky nad TV obrazom",
-  "about": "Malé živé widgety nad TV obrazom, ktoré ostanú aj po prepnutí kanála a skryjú sa v menu. Zložka Vianočné stromčeky: 20 animovaných priesvitných stromčekov so živými náhľadmi, 7 veľkostí, ľubovoľný roh a odstup, pomalý posun proti vypáleniu OLED. Nastavenia: Pluginy → Widgety.",
-  "version": "1.2",
+  "about": "Malé živé widgety nad TV obrazom, ktoré ostanú aj po prepnutí kanála a skryjú sa v menu. Zložky: Vianočné stromčeky (20 animovaných stromčekov so živými náhľadmi) a Teraz a potom (čo práve beží s ukazovateľom priebehu, čo ide ďalej a hodiny). Veľkosti, rohy, odstup, priesvitnosť a pomalý posun proti vypáleniu OLED. Nastavenia: Pluginy → Widgety.",
+  "version": "1.3",
   "changes": {
    "1.0": "Prvé vydanie: vianočný LED stromček.",
    "1.1": "Zložka Vianočné stromčeky: 20 animovaných priesvitných stromčekov so živými náhľadmi v nastaveniach.",
-   "1.2": "Voľba vzhľadu stromčeka: priesvitný alebo klasický (plný). Nová ikona pluginu."
+   "1.2": "Voľba vzhľadu stromčeka: priesvitný alebo klasický (plný). Nová ikona pluginu.",
+   "1.3": "Nový widget Teraz a potom: aktuálny program s ukazovateľom priebehu, nasledujúci program a hodiny v úzkom pruhu vpravo hore."
   }
  }
 }
