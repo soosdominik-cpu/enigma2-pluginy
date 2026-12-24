@@ -95,6 +95,7 @@
   "1.4": "Nový widget Meniny: dnešné a zajtrajšie meniny podľa slovenského kalendára, vzhľad úzky pruh alebo kalendárny lístok.",
   "1.5": "Nový widget Odpočítavanie: až 5 vlastných udalostí s názvom, dátumom a ikonou, opakovanie každý rok, najbližšia udalosť alebo striedanie.",
   "1.5.1": "Menšie veľkosti: widgety od 50 %, stromčeky aj v dvoch drobných veľkostiach (35 × 50 a 49 × 70).",
-  "1.5.2": "Meniny a Odpočítavanie sa skryjú, keď sa zobrazí infobar (dá sa vypnúť v nastaveniach)."
+  "1.5.2": "Meniny a Odpočítavanie sa skryjú, keď sa zobrazí infobar (dá sa vypnúť v nastaveniach).",
+  "1.6": "Nová zložka Ochrana OLED: kedy zobrazovať textové widgety (stále / 15 s po prepnutí / 30 s každých 5 min), jas textu (100/80/60 %), veľký rozsah posunu."
  }
 }
