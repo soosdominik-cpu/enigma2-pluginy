@@ -26,7 +26,7 @@ META = {
 META["enigma2-plugin-extensions-mojdom"] = ("Môj dom", "ovládanie domu cez Homey – len pre Dominika",
    "Aplikácia určená pre používateľa Dominik. Ovládanie domu cez Homey Pro: prehľad domu, miestnosti so svetlami, "
    "žalúziami a zásuvkami, tok energie z fotovoltiky a batérie s grafom, kúrenie Viessmann, bezpečnosť (zámok s PIN, "
-   "ventily, okná, hlásiče) a upozornenia počas TV (dopratá práčka, otvorené okno pri kúrení, poplach).")
+   "ventily, okná, hlásiče) a upozornenia počas TV (dopratá práčka, otvorené okno pri kúrení, poplach). Poštová schránka svieti nad TV obrazom, kým poštu nevyberieš.")
 META["enigma2-plugin-extensions-techmagazin"] = ("Tech magazín", "novinky: satelit, smarthome, mobily, technológie",
    "Domáce aj zahraničné novinky zo sveta satelitov, smarthome, mobilov a technológií – zahraničné preložené do slovenčiny. Rubrika „Týka sa ťa“ podľa tvojich zariadení, ranný prehľad a dôležité správy počas TV, QR kód na článok v mobile.")
 META["enigma2-plugin-extensions-vudoktor"] = ("VU+ Doktor", "zdravie prijímača, diagnostika a opravy",
