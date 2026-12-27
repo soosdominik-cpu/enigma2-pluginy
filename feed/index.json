@@ -180,6 +180,15 @@
    "1.5.2": "Plagáty a názvy skladieb aj pri Rádiu Expres, Europe 2, Melody, Rocku a ich tematických staniciach (berú sa zo zoznamu skladieb rádia)."
   }
  },
+ "enigma2-plugin-extensions-satladic": {
+  "name": "SatLadič",
+  "short": "nastavenie paraboly s mobilom",
+  "about": "Posiela kvalitu signálu z tunera (SNR v dB, sila, BER, zámok) cez domácu sieť do Android aplikácie SatLadič až 20× za sekundu. Mobil ukazuje veľké číslo, rezervu nad hranicou príjmu, graf, tón a vibrácie, takže parabolu dorovná jeden človek. Spárovanie PIN kódom na TV, z mobilu sa dá prelaďovať transpondéry. Spustenie: Pluginy → SatLadič.",
+  "version": "1.0",
+  "changes": {
+   "1.0": "Prvé vydanie."
+  }
+ },
  "enigma2-plugin-extensions-streamquality": {
   "name": "Kvalita streamu",
   "short": "bitrate a hodnotenie kvality programu",

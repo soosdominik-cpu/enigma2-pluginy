@@ -101,5 +101,8 @@
  "enigma2-plugin-extensions-mojezdravie": {
   "1.0": "Prvé vydanie.",
   "1.1": "Pribudol krvný tlak, kyslík v krvi a posledný tréning. Po spárovaní sa už neukazujú ukážkové údaje."
+ },
+ "enigma2-plugin-extensions-satladic": {
+  "1.0": "Prvé vydanie."
  }
 }

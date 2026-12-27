@@ -178,6 +178,17 @@ Size: 766714
 Filename: enigma2-plugin-extensions-radia_1.5.2_all.ipk
 Description: Radia - slovenske, ceske radia a nemecke slagre, logo, skladba, budik a casovac
 
+Package: enigma2-plugin-extensions-satladic
+Version: 1.0
+Depends: enigma2
+Section: extra
+Architecture: all
+Maintainer: Dominik
+MD5Sum: 0bb3f36ab5bea1fef23cb83d62de0a05
+Size: 14998
+Filename: enigma2-plugin-extensions-satladic_1.0_all.ipk
+Description: SatLadic - posiela SNR z tunera do mobilnej aplikacie SatLadic na nastavenie paraboly.
+
 Package: enigma2-plugin-extensions-streamquality
 Version: 1.0.1
 Depends: enigma2
