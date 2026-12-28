@@ -232,11 +232,12 @@
   "name": "UniFi sieť",
   "short": "živá mapa domácej siete a rýchlosť internetu",
   "about": "Farebná živá topológia siete UniFi: internet, brána, switche, Wi-Fi body a zariadenia, po čiarach tečú bodky podľa toho, koľko dát práve ide. Pri každom prvku rýchlosť a počet pripojených, slabý signál oranžovo, offline červeno. Meranie rýchlosti na bráne (ČERVENÉ), zoznam všetkých zariadení (ZELENÉ), história meraní a výpadkov (ŽLTÉ), graf za 24 h, najväčší odberatelia. Upozornenie nad TV na nové zariadenie a výpadok internetu. Pripojenie API kľúčom z UniFi (MODRÉ → Nastavenia).",
-  "version": "1.2",
+  "version": "1.3",
   "changes": {
    "1.0": "Prvé vydanie.",
    "1.1": "Rýchlosti sa počítajú z prenesených dát (predtým všade 0 kb/s), takže bodky tečú a „Najviac teraz“ ukazuje skutočné čísla. Skutočné obrázky zariadení UniFi a kamier Protect z katalógu Ubiquiti. Každý switch a Wi-Fi bod má vlastnú farbu. Pri Wi-Fi bodoch len zariadenia, ktoré práve prenášajú dáta. Väčšie písmo a rozloženie na celú obrazovku, zariadenia bez mena podľa výrobcu namiesto MAC adresy.",
-   "1.2": "Prehľadnejšia mapa: stĺpce Internet → UDM Pro → switche → Wi-Fi body pri svojom switchi, rovné spojnice bez krížení, switch pod switchom zvislou čiarou. Opravené počty zariadení (každé raz). Pri Wi-Fi bode alebo switchi najviac jedno zariadenie, ktoré práve berie viac ako 0,5 Mb/s. Počet zariadení ako odznak, texty sa zmestia, rámček výberu sedí. Nová položka v hlavnom menu s ikonou (dá sa vypnúť v nastaveniach)."
+   "1.2": "Prehľadnejšia mapa: stĺpce Internet → UDM Pro → switche → Wi-Fi body pri svojom switchi, rovné spojnice bez krížení, switch pod switchom zvislou čiarou. Opravené počty zariadení (každé raz). Pri Wi-Fi bode alebo switchi najviac jedno zariadenie, ktoré práve berie viac ako 0,5 Mb/s. Počet zariadení ako odznak, texty sa zmestia, rámček výberu sedí. Nová položka v hlavnom menu s ikonou (dá sa vypnúť v nastaveniach).",
+   "1.3": "Rozsiahlejší plugin so záložkami (◀ ▶, CH+/CH− alebo 1–6): Prehľad v štýle aplikácie UniFi (brána, internet, kvalita internetu za 24 h, meranie rýchlosti, prenos dnes podľa druhu, typy zariadení, najaktívnejšie Wi-Fi body a zariadenia, graf Wi-Fi zariadení a kvality Wi-Fi), Topológia, Zariadenia UniFi (verzia, aktualizácia, porty, záťaž, teplota), Klienti (signál, kvalita, prenos od pripojenia, triedenie ZELENÝM), Prenos (deň / týždeň / mesiac ŽLTÝM, podľa druhu, najviac dát) a História (7 dní, merania, výpadky). V nastaveniach sa dá vybrať záložka pri otvorení."
   },
   "only": "Dominik Soós"
  },
