@@ -51,7 +51,9 @@ META["enigma2-plugin-extensions-satladic"] = ("SatLadič", "nastavenie paraboly 
    "Posiela kvalitu signálu z tunera (SNR v dB, sila, BER, zámok) cez domácu sieť do Android aplikácie SatLadič až 20× za sekundu. Mobil ukazuje veľké číslo, rezervu nad hranicou príjmu, graf, tón a vibrácie, takže parabolu dorovná jeden človek. Spárovanie PIN kódom na TV, z mobilu sa dá prelaďovať transpondéry. Spustenie: Pluginy → SatLadič.")
 META["enigma2-plugin-extensions-strazca"] = ("Strážca", "záznam pamäte a výkonu – hľadanie spomalenia",
    "Každú minútu zapíše voľnú pamäť, obsadenie /tmp, pamäť a vlákna Enigmy, procesy, ktoré najviac zaťažujú procesor, teplotu a SNR. Pomáha zistiť, prečo obraz po čase začne trhať. Nič nemení. Záznam: /home/root/logs/strazca.csv, prehľad: Pluginy → Strážca.")
-ONLY = {"enigma2-plugin-extensions-mojezdravie": "Dominik Soós", "enigma2-plugin-extensions-strazca": "Dominik Soós", "enigma2-bootlogo-dominik": "Dominik Soós", "enigma2-plugin-extensions-mojdom": "Dominik", "enigma2-plugin-extensions-menuanim": "Dominik"}
+META["enigma2-plugin-extensions-unifisiet"] = ("UniFi sieť", "živá mapa domácej siete a rýchlosť internetu",
+   "Farebná živá topológia siete UniFi: internet, brána, switche, Wi-Fi body a zariadenia, po čiarach tečú bodky podľa toho, koľko dát práve ide. Pri každom prvku rýchlosť a počet pripojených, slabý signál oranžovo, offline červeno. Meranie rýchlosti na bráne (ČERVENÉ), zoznam všetkých zariadení (ZELENÉ), história meraní a výpadkov (ŽLTÉ), graf za 24 h, najväčší odberatelia. Upozornenie nad TV na nové zariadenie a výpadok internetu. Pripojenie API kľúčom z UniFi (MODRÉ → Nastavenia).")
+ONLY = {"enigma2-plugin-extensions-mojezdravie": "Dominik Soós", "enigma2-plugin-extensions-unifisiet": "Dominik Soós", "enigma2-plugin-extensions-strazca": "Dominik Soós", "enigma2-bootlogo-dominik": "Dominik Soós", "enigma2-plugin-extensions-mojdom": "Dominik", "enigma2-plugin-extensions-menuanim": "Dominik"}
 CHANGES_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "changes.json")
 changes = json.load(open(CHANGES_FILE)) if os.path.isfile(CHANGES_FILE) else {}
 blocks, index = [], {}

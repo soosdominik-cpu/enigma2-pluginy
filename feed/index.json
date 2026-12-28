@@ -228,6 +228,16 @@
    "2.1.1": "Oprava pádu (modrá obrazovka) pri otvorení zoznamu „Kamery pre upozornenia“. Obsahuje všetko z 2.1: upozornenia len z vybraných kamier a pri každej kamere výber, čo hlásiť."
   }
  },
+ "enigma2-plugin-extensions-unifisiet": {
+  "name": "UniFi sieť",
+  "short": "živá mapa domácej siete a rýchlosť internetu",
+  "about": "Farebná živá topológia siete UniFi: internet, brána, switche, Wi-Fi body a zariadenia, po čiarach tečú bodky podľa toho, koľko dát práve ide. Pri každom prvku rýchlosť a počet pripojených, slabý signál oranžovo, offline červeno. Meranie rýchlosti na bráne (ČERVENÉ), zoznam všetkých zariadení (ZELENÉ), história meraní a výpadkov (ŽLTÉ), graf za 24 h, najväčší odberatelia. Upozornenie nad TV na nové zariadenie a výpadok internetu. Pripojenie API kľúčom z UniFi (MODRÉ → Nastavenia).",
+  "version": "1.0",
+  "changes": {
+   "1.0": "Prvé vydanie."
+  },
+  "only": "Dominik Soós"
+ },
  "enigma2-plugin-extensions-vudoktor": {
   "name": "VU+ Doktor",
   "short": "zdravie prijímača, diagnostika a opravy",
