@@ -189,6 +189,16 @@
    "1.0": "Prvé vydanie."
   }
  },
+ "enigma2-plugin-extensions-strazca": {
+  "name": "Strážca",
+  "short": "záznam pamäte a výkonu – hľadanie spomalenia",
+  "about": "Každú minútu zapíše voľnú pamäť, obsadenie /tmp, pamäť a vlákna Enigmy, procesy, ktoré najviac zaťažujú procesor, teplotu a SNR. Pomáha zistiť, prečo obraz po čase začne trhať. Nič nemení. Záznam: /home/root/logs/strazca.csv, prehľad: Pluginy → Strážca.",
+  "version": "1.0",
+  "changes": {
+   "1.0": "Prvé vydanie."
+  },
+  "only": "Dominik Soós"
+ },
  "enigma2-plugin-extensions-streamquality": {
   "name": "Kvalita streamu",
   "short": "bitrate a hodnotenie kvality programu",

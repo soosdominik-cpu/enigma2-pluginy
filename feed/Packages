@@ -189,6 +189,17 @@ Size: 14998
 Filename: enigma2-plugin-extensions-satladic_1.0_all.ipk
 Description: SatLadic - posiela SNR z tunera do mobilnej aplikacie SatLadic na nastavenie paraboly.
 
+Package: enigma2-plugin-extensions-strazca
+Version: 1.0
+Depends: enigma2
+Section: extra
+Architecture: all
+Maintainer: Dominik
+MD5Sum: 92ba693c759bc92fb2c589010ed6d4ef
+Size: 11808
+Filename: enigma2-plugin-extensions-strazca_1.0_all.ipk
+Description: Strazca - kazdu minutu zapise pamat, procesor, /tmp, teplotu a SNR na hladanie spomalenia.
+
 Package: enigma2-plugin-extensions-streamquality
 Version: 1.0.1
 Depends: enigma2
