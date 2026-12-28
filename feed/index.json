@@ -242,6 +242,15 @@
   },
   "only": "Dominik Soós"
  },
+ "enigma2-plugin-extensions-vucontrol": {
+  "name": "VU+ Control",
+  "short": "fotky a videá z mobilu na TV (VU+ Control Pro)",
+  "about": "Doplnok k Android aplikácii VU+ Control Pro. Spáruje sa s mobilom PIN kódom na TV a potom ukáže fotky z mobilu na celú obrazovku (šípkami ďalšia, OK prezentácia) a pustí video priamo z mobilu bez kopírovania. Ovládač, kanály, EPG a signál apka berie z OpenWebif. Po inštalácii reštartuj GUI.",
+  "version": "1.0",
+  "changes": {
+   "1.0": "Prvé vydanie: spárovanie s aplikáciou VU+ Control Pro, fotky na celú obrazovku s prezentáciou, video z mobilu."
+  }
+ },
  "enigma2-plugin-extensions-vudoktor": {
   "name": "VU+ Doktor",
   "short": "zdravie prijímača, diagnostika a opravy",

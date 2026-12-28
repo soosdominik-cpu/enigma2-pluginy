@@ -244,6 +244,17 @@ Size: 151128
 Filename: enigma2-plugin-extensions-unifisiet_1.4_all.ipk
 Description: UniFi siet - ziva mapa domacej siete UniFi, rychlost internetu, zariadenia a upozornenia.
 
+Package: enigma2-plugin-extensions-vucontrol
+Version: 1.0
+Depends: enigma2
+Section: extra
+Architecture: all
+Maintainer: Dominik
+MD5Sum: d66ad135c3b7cad4e9d94bf855e949db
+Size: 12410
+Filename: enigma2-plugin-extensions-vucontrol_1.0_all.ipk
+Description: VU+ Control - fotky a videa z mobilu na TV pre aplikaciu VU+ Control Pro (Android).
+
 Package: enigma2-plugin-extensions-vudoktor
 Version: 1.0.2
 Depends: enigma2, python3-pillow
