@@ -111,6 +111,7 @@
   "1.0": "Prvé vydanie."
  },
  "enigma2-plugin-extensions-unifisiet": {
-  "1.0": "Prvé vydanie."
+  "1.0": "Prvé vydanie.",
+  "1.1": "Rýchlosti sa počítajú z prenesených dát (predtým všade 0 kb/s), takže bodky tečú a „Najviac teraz“ ukazuje skutočné čísla. Skutočné obrázky zariadení UniFi a kamier Protect z katalógu Ubiquiti. Každý switch a Wi-Fi bod má vlastnú farbu. Pri Wi-Fi bodoch len zariadenia, ktoré práve prenášajú dáta. Väčšie písmo a rozloženie na celú obrazovku, zariadenia bez mena podľa výrobcu namiesto MAC adresy."
  }
 }

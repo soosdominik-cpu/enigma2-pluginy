@@ -232,9 +232,10 @@
   "name": "UniFi sieť",
   "short": "živá mapa domácej siete a rýchlosť internetu",
   "about": "Farebná živá topológia siete UniFi: internet, brána, switche, Wi-Fi body a zariadenia, po čiarach tečú bodky podľa toho, koľko dát práve ide. Pri každom prvku rýchlosť a počet pripojených, slabý signál oranžovo, offline červeno. Meranie rýchlosti na bráne (ČERVENÉ), zoznam všetkých zariadení (ZELENÉ), história meraní a výpadkov (ŽLTÉ), graf za 24 h, najväčší odberatelia. Upozornenie nad TV na nové zariadenie a výpadok internetu. Pripojenie API kľúčom z UniFi (MODRÉ → Nastavenia).",
-  "version": "1.0",
+  "version": "1.1",
   "changes": {
-   "1.0": "Prvé vydanie."
+   "1.0": "Prvé vydanie.",
+   "1.1": "Rýchlosti sa počítajú z prenesených dát (predtým všade 0 kb/s), takže bodky tečú a „Najviac teraz“ ukazuje skutočné čísla. Skutočné obrázky zariadení UniFi a kamier Protect z katalógu Ubiquiti. Každý switch a Wi-Fi bod má vlastnú farbu. Pri Wi-Fi bodoch len zariadenia, ktoré práve prenášajú dáta. Väčšie písmo a rozloženie na celú obrazovku, zariadenia bez mena podľa výrobcu namiesto MAC adresy."
   },
   "only": "Dominik Soós"
  },

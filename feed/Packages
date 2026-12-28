@@ -234,14 +234,14 @@ Filename: enigma2-plugin-extensions-unifiprotect_2.1.1_all.ipk
 Description: Kamery UniFi Protect na Enigma2 - mriezka kamier, zivy obraz, udalosti a upozornenia pocas TV (Integration API).
 
 Package: enigma2-plugin-extensions-unifisiet
-Version: 1.0
+Version: 1.1
 Depends: enigma2, python3-pillow
 Section: extra
 Architecture: all
 Maintainer: Dominik
-MD5Sum: 91721bab01440facdc40c206a5f6b7a4
-Size: 86676
-Filename: enigma2-plugin-extensions-unifisiet_1.0_all.ipk
+MD5Sum: ca8858c39796a5ef61c58c3050257446
+Size: 88210
+Filename: enigma2-plugin-extensions-unifisiet_1.1_all.ipk
 Description: UniFi siet - ziva mapa domacej siete UniFi, rychlost internetu, zariadenia a upozornenia.
 
 Package: enigma2-plugin-extensions-vudoktor
