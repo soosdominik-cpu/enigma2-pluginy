@@ -99,7 +99,7 @@
   "name": "Môj dom",
   "short": "ovládanie domu cez Homey – len pre Dominika",
   "about": "Aplikácia určená pre používateľa Dominik. Ovládanie domu cez Homey Pro: prehľad domu, miestnosti so svetlami, žalúziami a zásuvkami, tok energie z fotovoltiky a batérie s grafom, kúrenie Viessmann, bezpečnosť (zámok s PIN, ventily, okná, hlásiče) a upozornenia počas TV (dopratá práčka, otvorené okno pri kúrení, poplach). Poštová schránka svieti nad TV obrazom, kým poštu nevyberieš.",
-  "version": "1.7",
+  "version": "1.8",
   "changes": {
    "1.0": "Prvá verzia: Prehľad, Miestnosti, Energia, Kúrenie a Bezpečnosť, ovládanie svetiel, jasu, žalúzií, zásuviek, termostatu a režimov kúrenia, zámok a ventily chránené PIN-om, graf energie po hodinách/dňoch a upozornenia počas TV.",
    "1.1": "Nová karta Kúrenie s kotlom Viessmann: animovaný kotol (plameň pri horení, žiariace rúrky, tečúca voda k vykurovaniu a TÚV, točiace sa čerpadlo), vonkajšia teplota, izba, modulácia, stav systému, plyn dnes/mesiac/rok aj v eurách, elektrina, graf plynu za 7 dní, tlačidlo Ohriať vodu teraz, prepínače Komfort a Eko, výber režimu a teploty TÚV. Ovládanie len šípkami a OK. Nové upozornenia: teplá voda vychladla (OK spustí ohrev), kotol odpojený, hrozí mráz. Oprava: plyn sa ukazoval v m³, správne je kWh.",
@@ -112,7 +112,8 @@
    "1.4": "Poštová schránka: keď príde pošta, nad TV obrazom vybehne veľký widget, potom sa zmenší na malú bublinu, ktorá svieti, kým poštu nevyberieš; po vybratí na chvíľu zozelenie a zmizne. V Môj dom svieti schránka hore na každej záložke, je aj v Prehľade a v Bezpečnosti. Nastavenia: poloha, veľkosť, farba, priesvitnosť, ako dlho je veľký, pulzovanie, posun proti vypáleniu OLED a ukážka na skúšku. Oprava: otvorenie dvierok na vyberanie už nehlási „Prišla pošta“.",
    "1.5": "Nový widget okien a dverí: pri otvorení alebo zatvorení okna, dverí, brány či skrine sa nad TV na pár sekúnd zasunie karta (oranžová = otvorené, zelená = zatvorené, aj ako dlho bolo otvorené), najviac tri pod sebou. Kým je zapnutý, Homey sa kontroluje každé 3 sekundy. Nastavenia: čo hlásiť (otvorenie aj zatvorenie / len otvorenie), výber senzorov (skrine na začiatku vypnuté), poloha, veľkosť, doba zobrazenia, v noci len otvorenie dverí a brány, ukážka na skúšku. Počas nahrávania a v pohotovosti sa neukazuje.",
    "1.6": "Živé zmeny z Homey: prijímač sa na Homey pripojí natrvalo a každú zmenu (svetlo, okno, dvere, teplota, kotol, energia) ukáže zhruba do sekundy, bez sťahovania celého zoznamu každé 3 s. Celý zoznam sa pre istotu obnoví raz za minútu; keď živé spojenie vypadne alebo ho API kľúč nedovolí, obnova ide po starom každé 3 s. Stav živých zmien ukáže Nastavenia → test pripojenia; dá sa vypnúť v nastaveniach.",
-   "1.7": "Nastavenie „PLUGIN: zapnutý“ úplne hore v nastaveniach. Keď je vypnutý, Môj dom sa nepripája na Homey, neukazuje upozornenia, widget okien a dverí ani poštu nad TV a zmizne z hlavného menu. Nastavenia ostanú. Znova sa zapne v nastaveniach alebo otvorením Môj dom zo zoznamu pluginov (spýta sa „Zapnúť?“). Netreba reštartovať GUI."
+   "1.7": "Nastavenie „PLUGIN: zapnutý“ úplne hore v nastaveniach. Keď je vypnutý, Môj dom sa nepripája na Homey, neukazuje upozornenia, widget okien a dverí ani poštu nad TV a zmizne z hlavného menu. Nastavenia ostanú. Znova sa zapne v nastaveniach alebo otvorením Môj dom zo zoznamu pluginov (spýta sa „Zapnúť?“). Netreba reštartovať GUI.",
+   "1.8": "Karta ENERGIA TERAZ na Prehľade má rovnakú kresbu ako záložka Energia: slnko alebo mesiac, fotovoltický panel, batéria, dom a stĺp vedenia s bežiacim tokom, výroba teraz a dnes, stav batérie, spotreba domu, sieť a pás „spotreby kryje slnko a batéria“."
   },
   "only": "Dominik"
  },
