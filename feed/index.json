@@ -99,7 +99,7 @@
   "name": "Môj dom",
   "short": "ovládanie domu cez Homey – len pre Dominika",
   "about": "Aplikácia určená pre používateľa Dominik. Ovládanie domu cez Homey Pro: prehľad domu, miestnosti so svetlami, žalúziami a zásuvkami, tok energie z fotovoltiky a batérie s grafom, kúrenie Viessmann, bezpečnosť (zámok s PIN, ventily, okná, hlásiče) a upozornenia počas TV (dopratá práčka, otvorené okno pri kúrení, poplach). Poštová schránka svieti nad TV obrazom, kým poštu nevyberieš.",
-  "version": "1.12",
+  "version": "1.13",
   "changes": {
    "1.0": "Prvá verzia: Prehľad, Miestnosti, Energia, Kúrenie a Bezpečnosť, ovládanie svetiel, jasu, žalúzií, zásuviek, termostatu a režimov kúrenia, zámok a ventily chránené PIN-om, graf energie po hodinách/dňoch a upozornenia počas TV.",
    "1.1": "Nová karta Kúrenie s kotlom Viessmann: animovaný kotol (plameň pri horení, žiariace rúrky, tečúca voda k vykurovaniu a TÚV, točiace sa čerpadlo), vonkajšia teplota, izba, modulácia, stav systému, plyn dnes/mesiac/rok aj v eurách, elektrina, graf plynu za 7 dní, tlačidlo Ohriať vodu teraz, prepínače Komfort a Eko, výber režimu a teploty TÚV. Ovládanie len šípkami a OK. Nové upozornenia: teplá voda vychladla (OK spustí ohrev), kotol odpojený, hrozí mráz. Oprava: plyn sa ukazoval v m³, správne je kWh.",
@@ -117,7 +117,8 @@
    "1.9": "Widget Práčovňa nad TV: kým beží práčka alebo sušička, v rohu svieti karta s točiacim sa bubnom (práčka perie – voda a bublinky, sušička suší – teplo a para), displejom PERIE / SUŠÍ, pásikmi výkonu a spolu príkonom z Homey. Zmizne minútu po dobehnutí. Nastavenia: zapnúť, poloha, veľkosť, skryť počas nahrávania a v tichých hodinách, ukážka nad TV. Točiaci sa bubon aj v Prehľade v časti Práve beží.",
    "1.10": "Widget Práčovňa má novú veľkosť „veľmi malý“ (asi polovica strednej). Vyberieš ju v nastaveniach: PRÁČOVŇA – veľkosť.",
    "1.11": "Plynulejšie animácie v Prehľade a na záložke Energia: pás „spotreby kryje slnko a batéria“ sa prekreslí len pri zmene a na pozadí, animácie bežia rovnomerne 12 snímok za sekundu, body na oblúkoch sa kreslia na menšej ploche, slnko a mesiac sa menia pomalšie. Nové nastavenie OSTATNÉ – animácie: plynulé / úsporné / vypnuté.",
-   "1.12": "Oprava sekania animácií: ciferník kúrenia v Prehľade a grafy (Energia, Kúrenie) sa už nekreslia pri každej zmene z Homey, ale len keď sa hodnota zmení, a na pozadí. Pri živých zmenách sa obrazovka prekreslí najviac raz za sekundu, zvyšok času patrí plynulým animáciám."
+   "1.12": "Oprava sekania animácií: ciferník kúrenia v Prehľade a grafy (Energia, Kúrenie) sa už nekreslia pri každej zmene z Homey, ale len keď sa hodnota zmení, a na pozadí. Pri živých zmenách sa obrazovka prekreslí najviac raz za sekundu, zvyšok času patrí plynulým animáciám.",
+   "1.13": "Nová záložka Kúrenie s animáciami: kotol, podlahovka a zásobník s tečúcou vodou a točiacimi sa čerpadlami (podľa toho, či sa kúri alebo ohrieva voda), ciferník modulácie horáka s plameňom, požadovaná teplota v dome aj v zásobníku priamo s – a +, prepínateľný pás Teploty / Plyn / Horák."
   },
   "only": "Dominik"
  },

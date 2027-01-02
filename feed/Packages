@@ -110,15 +110,15 @@ Filename: enigma2-plugin-extensions-menuanim_1.0.4_all.ipk
 Description: Animacia v menu - VU+ Solo 4K pohana OpenATV v hlavnom menu
 
 Package: enigma2-plugin-extensions-mojdom
-Version: 1.12
+Version: 1.13
 Depends: enigma2
 Recommends: python3-pillow
 Section: extra
 Architecture: all
 Maintainer: Claude
-MD5Sum: 445697ce929ae0576062c7684b520d68
-Size: 21130672
-Filename: enigma2-plugin-extensions-mojdom_1.12_all.ipk
+MD5Sum: 343d029376c01df193bc6008963d5278
+Size: 23948536
+Filename: enigma2-plugin-extensions-mojdom_1.13_all.ipk
 Description: Moj dom - ovladanie domu cez Homey (len pre pouzivatela Dominik)
 
 Package: enigma2-plugin-extensions-mojezdravie
